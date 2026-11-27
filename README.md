@@ -62,3 +62,4 @@ indexes describe exactly the passages, timeline events and quiz answers trace to
   attribution, see [CONTENT-LICENSE.md](CONTENT-LICENSE.md). Articles are adapted from Wikipedia (CC BY-SA 4.0);
   map data is from Natural Earth (public domain).
 - Embedding model: all-MiniLM-L6-v2 (Apache-2.0).
+# mesurado_
