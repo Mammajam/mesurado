@@ -10,7 +10,7 @@ Update Status here as work proceeds and commit daily.
 | M1 Foundation | Nov 19 | Steering files and six specs approved; validator server started |
 | M2 Offline basics | Nov 24 | Pack v1 passes validation; articles and search work in airplane mode (Tier 1 demoable) |
 | M3 Grounded Ask | Nov 28 | Ask answers from retrieved passages with citations; eval harness runs; model tier works or is dropped |
-| M4 Features complete | Nov 29 | Map, timeline, quizzes work offline |
+| M4 Features complete | Nov 29 | Dropped 2026-11-27: map, timeline and quizzes cut |
 | M5 Freeze | Dec 1 | Freeze tag; final eval recorded on demo device |
 | M6 Recorded | Dec 2 | Demo public on YouTube; Kiro write-up complete |
 | M7 Submitted | Dec 3 | Devpost complete, every field checked |
@@ -27,7 +27,7 @@ Status: [ ] not started, [~] in progress, [x] done
 - [x] 1.1 Steering files (product, tech, structure, cite-or-refuse, license record). Nov 16-17. Dep 0.3 (5 files in .kiro/steering, 2026-11-16)
 - [~] 1.2 Six specs (pipeline, search, Ask, map+timeline, quizzes, evaluation), each requirements/design/tasks. Nov 17-19. Dep 1.1 (content-pipeline spec drafted 2026-11-16; pipeline, search, ask-mode and all six specs drafted; review and approval pending for gate M1)
 - [~] 1.3 Pack-validator MCP server. Nov 18-20. Dep 1.2. Fails on missing license / untraceable passage (server and shared validator built; 19 tests pass incl. a stdio MCP client test; first call from Kiro still to verify)
-- [ ] 1.4 Two hooks (validate+evaluate on pack change; regenerate test checklist on spec change). Nov 19-20. Dep 1.2, 1.3
+- [~] 1.4 Two hooks (validate+evaluate on pack change; regenerate test checklist on spec change). Nov 19-20. Dep 1.2, 1.3
 
 ### WP2 Content pipeline and pack
 - [~] 2.1 Select articles, write source manifest. Nov 18-19. Dep 1.2 (88 articles selected and fetched; expert review of the list pending)
@@ -37,15 +37,15 @@ Status: [ ] not started, [~] in progress, [x] done
 - [CUT] 2.5 ~~Curation agent in .kiro/agents (optional, first to cut). Nov 20-22. Dep 1.2~~
 
 ### WP3 Client app
-- [ ] 3.1 PWA shell, service worker, install prompt, offline cache. Nov 19-21. Dep 0.4, 1.2
-- [ ] 3.2 Article reader over ZIM. Nov 21-23. Dep 2.4, 3.1
+- [~] 3.1 PWA shell, service worker, install prompt, offline cache. Nov 19-21. Dep 0.4, 1.2 (built 2026-11-27 in app/; works with the server off in a desktop browser; install and airplane mode on the demo phone not yet tested)
+- [~] 3.2 Article reader over ZIM. Nov 21-23. Dep 2.4, 3.1 (reader with passage highlight and attribution built 2026-11-27; it reads the pack's article text files, not the ZIM, pending a decision; no images in the pack yet)
 - [ ] 3.3 Search UI (keyword + semantic). Nov 23-25. Dep 2.3, 3.1
 - [ ] 3.4 Ask mode retrieval-only (Tier 1), refuses below threshold. Nov 24-25. Dep 3.3
 - [CUT] 3.5 ~~Ask mode with on-device model (Tier 2), falls back to 3.4. Nov 25-28. Dep 3.4, 0.4~~
-- [ ] 3.6 Offline map + timeline linked to articles. Nov 24-29. Dep 3.2
-- [ ] 3.7 Quizzes from passages, source shown. Nov 26-29. Dep 3.3
+- [CUT] 3.6 ~~Offline map + timeline linked to articles. Nov 24-29. Dep 3.2~~
+- [CUT] 3.7 ~~Quizzes from passages, source shown. Nov 26-29. Dep 3.3~~
 - [CUT] 3.8 ~~Device tier selector + settings. Nov 27-28. Dep 3.5~~
-- [ ] 3.9 Design pass: empty/error/low-power, a11y, reduced motion. Nov 29-30. Dep 3.6, 3.7
+- [ ] 3.9 Design pass: empty/error/low-power, a11y, reduced motion. Nov 29-30. Dep 3.4
 
 ### WP4 Evaluation
 - [ ] 4.1 Question set from pack passages with expected sources. Nov 22-25. Dep 2.2
@@ -101,3 +101,8 @@ start pack v1 with history + geography, adding science and mathematics only if M
 Dropped: 2.5 curation agent, 3.5 on-device model, 3.8 tier selector, 5.7 blog and social posts.
 Knock-on changes: 4.4 now depends on 4.2 only; 5.4 write-up lists no curation agent; pack v1 = history + geography first,
 science and mathematics added only if gate M2 (Nov 24) passes on time. Remaining cut order if still behind: 3.7 quizzes, then 3.6 map and timeline.
+
+## Cuts applied 2026-11-27
+Dropped: 3.6 offline map and timeline, 3.7 quizzes. The pipeline still builds timeline.json, the fallback map and quiz
+candidates; the app does not show them. Remaining order: 3.1, 3.2, 3.3, 3.4, then 4.1, 4.2, 4.4 and WP5.
+Where the sections above list map, timeline or quizzes as slack or never-cut work, this section replaces them.

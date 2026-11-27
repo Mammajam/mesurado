@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Regenerate the test checklist when a spec changes",
+      "description": "When a requirements, design or tasks file under .kiro/specs changes, rebuild docs/test-checklist.md from the specs and the tests that cite them.",
+      "trigger": "FileSave",
+      "matcher": "\\.kiro/specs/.*\\.md$",
+      "action": {
+        "type": "command",
+        "command": "uv run --python 3.12 python tools/hooks/checklist.py"
+      },
+      "timeout": 60,
+      "enabled": true
+    }
+  ]
+}

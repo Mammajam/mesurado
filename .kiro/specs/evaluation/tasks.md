@@ -35,9 +35,9 @@ Never-cut items (plan): 4.1, 4.2, 4.4. The property suite (4.3) is the main Kiro
   - [ ] 5.3 Core three first: citation resolution, refusal below threshold, license record completeness. _R5.1_
 
 - [ ] 6. Automation (plan 1.4)
-  - [ ] 6.1 Kiro hook: on pack or `ask.json` change run validator and desktop evaluation; write `eval/results/latest.md`. _R6.1_
-  - [ ] 6.2 Kiro hook: on spec change regenerate `docs/test-checklist.md`. _R6.2_
-  - [ ] 6.3 Each hook fires once in a test run (plan 1.4 done-when). _R6_
+  - [x] 6.1 Kiro hook: on pack or `ask.json` change run validator and desktop evaluation; write `eval/results/latest.md`. _R6.1_
+  - [x] 6.2 Kiro hook: on spec change regenerate `docs/test-checklist.md`. _R6.2_
+  - [ ] 6.3 Each hook fires once in a test run (plan 1.4 done-when). _R6_ (scripts and hook files tested; firing inside Kiro not yet observed)
 
 - [ ] 7. Final run (plan 4.4)
   - [ ] 7.1 Freeze tag, final pack, test split, on the demo Android phone with the network disabled. _R7.1_

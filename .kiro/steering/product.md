@@ -10,15 +10,15 @@ answers only from its own sources and shows the citation. Entry: Kiroween 2026, 
 
 ## Users and goal
 Students with little or no connectivity (about 70% of Liberians are offline). With the device in airplane mode a
-student can look up a topic, explore the map and timeline, take a quiz, and ask a question answered only from the
+student can look up a topic and ask a question answered only from the
 content pack, with the source passage shown.
 
 ## Demo platform
 The demo and primary target is a low-end Android phone running Chrome, with a laptop as backup. Design for a small touch screen first.
 
 ## Features in scope
-Articles and images, hybrid keyword and semantic search, timeline, offline map, quizzes from passages, Ask mode
-(retrieval-only, Tier 1). Stretch: dictionary. Pack v1: Liberian and African history plus geography; science and
+Articles and images, hybrid keyword and semantic search, Ask mode (retrieval-only, Tier 1). Timeline, offline map and
+quizzes were cut on 2026-11-27 (future work; do not build screens for them). Stretch: dictionary. Pack v1: Liberian and African history plus geography; science and
 mathematics only if the plan's gate M2 passes on time.
 
 ## Out of scope
