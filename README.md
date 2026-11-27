@@ -14,7 +14,9 @@ Entry for Kiroween 2026, Resurrection track. The plan and the architecture are i
 | Quiz bank | candidates generated; the bank stays empty until questions are reviewed by a person |
 | Images, pack size and speed on the demo phone | not started |
 | App shell (installable, offline cache) and article reader with passage highlight and attribution | working in a desktop browser; not yet tested on the demo phone |
-| Search and Ask | not started |
+| Keyword search (worker, typeahead, highlighted passages) | working in a desktop browser; meaning-based search not built |
+| Ask (quotes with citations, refuses when the pack does not cover a question) | working in a desktop browser; thresholds not yet tuned |
+| Evaluation (question set, harness, results) | not started |
 | Map, timeline and quiz screens | cut on 2026-11-27 |
 
 ## Build the content pack
@@ -50,7 +52,8 @@ uv run --python 3.12 pytest
 
 ## Run the app
 
-Needs Node 22 or later and a built pack. The app has no JavaScript dependencies.
+Needs Node 22 or later and a built pack. The app has no JavaScript dependencies at run time; the tests use one
+(see [docs/third-party.md](docs/third-party.md)).
 
 ```bash
 node app/build.mjs
@@ -60,11 +63,34 @@ node app/build.mjs
 node app/serve.mjs
 ```
 
-Open http://localhost:4173. The first visit saves the app (about 28 KB) and the pack (about 7.4 MB); after that it
+Open http://localhost:4173. The first visit saves the app (about 68 KB) and the pack (about 7.4 MB); after that it
 works with no network. `app/dist/` is a static site: any HTTPS host can serve it. Run the app tests:
 
 ```bash
-node --test app/test/app.test.mjs
+npm ci --prefix app
+```
+
+```bash
+npm test --prefix app
+```
+
+## How Ask decides
+
+Ask uses no generative model. It searches the pack, refuses if the best passage matches too little of the question, and
+otherwise quotes sentences word for word. A check in code ([app/src/ask.js](app/src/ask.js), `resolveExtracts`) drops any
+quote it cannot find in a licensed article. Keyword matching can still quote a sentence that shares the question's words
+but does not answer it; see [the development probe](eval/results/ask-probe.md). Settings are in
+[app/config/](app/config/).
+
+## Evaluation questions
+
+[eval/questions.yaml](eval/questions.yaml) holds 60 in-pack, 25 out-of-pack and 10 sensitive questions, split into dev
+and test halves ([eval/splits.json](eval/splits.json)). They were drafted by Claude, which also wrote the search and Ask
+code, and a subject expert has not reviewed them yet. No accuracy numbers have been measured with them. To check that
+every expected quote is still in the built pack:
+
+```bash
+uv run --python 3.12 python eval/preflight.py
 ```
 
 ## What is in a pack

@@ -23,6 +23,7 @@ export function build({ pack = join(APP, "..", "pipeline", "out", "dev"), out = 
 
   rmSync(out, { recursive: true, force: true });
   cpSync(join(APP, "src"), out, { recursive: true });
+  cpSync(join(APP, "config"), join(out, "config"), { recursive: true });
   mkdirSync(join(out, "icons"), { recursive: true });
   for (const size of [192, 512]) writeFileSync(join(out, "icons", `icon-${size}.png`), iconPng(size));
 

@@ -1,6 +1,6 @@
 // App tests (plan 3.1, 3.2). The pack tests need a built pack in pipeline/out/dev and are skipped without one.
 import assert from "node:assert/strict";
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { test } from "node:test";
@@ -110,7 +110,7 @@ test("build output is complete, repeatable, and every passage can be shown", { s
 });
 
 test("the shell loads nothing from another host", () => {
-  for (const f of ["index.html", "styles.css", "main.js", "sw.js", "offline.js", "pack.js", "article.js", "manifest.webmanifest"]) {
+  for (const f of readdirSync(join(ROOT, "app", "src"))) {
     assert.doesNotMatch(readFileSync(join(ROOT, "app", "src", f), "utf-8"), /https?:\/\//, f);
   }
 });

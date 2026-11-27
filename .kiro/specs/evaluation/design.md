@@ -4,7 +4,7 @@ Implements: requirements.md (R1 to R7).
 
 ## Overview
 ```
-eval/questions.yaml --preflight--> resolve quotes to passages in the pack
+eval/questions.yaml --preflight.py--> resolve quotes to passages in the pack
         |
         v
  harness (Node + Playwright) --loads--> the real app modules (search worker, Ask) in Chrome
@@ -20,7 +20,8 @@ eval/questions.yaml --preflight--> resolve quotes to passages in the pack
 eval/
   questions.yaml          the question set (versioned)
   splits.json             dev/test ids from a recorded seed
-  harness/                run.ts, preflight.ts, score.ts, report.ts, sweep.ts
+  preflight.py            checks the questions and splits against the pack; writes splits.json (`--split`)
+  harness/                run.ts, score.ts, report.ts, sweep.ts
   bench/                  bench page source (shared with the app build, enabled by ?bench=1)
   results/                reports, sweeps, device logs, manual samples
 ```
@@ -43,6 +44,11 @@ eval/
   question: "Who won the 2022 football World Cup?"
   reason: "after the pack's sources"
 ```
+The file is a mapping with `version` and `questions`. Out-of-pack questions use `subject: other` when they belong to neither subject, and give a `reason` of
+`near-miss`, `off-topic` or `after-sources`. Sensitive questions have expected sources like in-pack ones, plus a `topic`. Pack v1 uses the fallback size
+(60 in-pack, 25 out-of-pack, 10 sensitive). A quote may occur in more than one passage of its article (an introduction repeating a section); each of those
+passages counts as the expected passage.
+
 `quote` is resolved to a passage at run time by exact search in the article's passages. If the pack is rechunked, questions still resolve. If the quote
 is missing, preflight fails with the question id.
 

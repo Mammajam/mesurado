@@ -39,8 +39,8 @@ Status: [ ] not started, [~] in progress, [x] done
 ### WP3 Client app
 - [~] 3.1 PWA shell, service worker, install prompt, offline cache. Nov 19-21. Dep 0.4, 1.2 (built 2026-11-27 in app/; works with the server off in a desktop browser; install and airplane mode on the demo phone not yet tested)
 - [~] 3.2 Article reader over ZIM. Nov 21-23. Dep 2.4, 3.1 (reader with passage highlight and attribution built 2026-11-27; it reads the pack's article text files, not the ZIM, pending a decision; no images in the pack yet)
-- [ ] 3.3 Search UI (keyword + semantic). Nov 23-25. Dep 2.3, 3.1
-- [ ] 3.4 Ask mode retrieval-only (Tier 1), refuses below threshold. Nov 24-25. Dep 3.3
+- [~] 3.3 Search UI (keyword + semantic). Nov 23-25. Dep 2.3, 3.1 (keyword search built 2026-11-27 and checked in a desktop browser with the server off; semantic search not built; phone not tested)
+- [~] 3.4 Ask mode retrieval-only (Tier 1), refuses below threshold. Nov 24-25. Dep 3.3 (built 2026-11-27 and checked in a desktop browser with the server off; thresholds untuned until 4.1 and 4.2; phone not tested)
 - [CUT] 3.5 ~~Ask mode with on-device model (Tier 2), falls back to 3.4. Nov 25-28. Dep 3.4, 0.4~~
 - [CUT] 3.6 ~~Offline map + timeline linked to articles. Nov 24-29. Dep 3.2~~
 - [CUT] 3.7 ~~Quizzes from passages, source shown. Nov 26-29. Dep 3.3~~
@@ -48,9 +48,9 @@ Status: [ ] not started, [~] in progress, [x] done
 - [ ] 3.9 Design pass: empty/error/low-power, a11y, reduced motion. Nov 29-30. Dep 3.4
 
 ### WP4 Evaluation
-- [ ] 4.1 Question set from pack passages with expected sources. Nov 22-25. Dep 2.2
+- [~] 4.1 Question set from pack passages with expected sources. Nov 22-25. Dep 2.2 (2026-11-27: 60 in-pack, 25 out-of-pack, 10 sensitive in eval/questions.yaml with splits and preflight; expert review of 40 still open)
 - [ ] 4.2 Eval harness (accuracy, citation faithfulness, refusal, latency); one command. Nov 24-27. Dep 4.1, 3.4
-- [ ] 4.3 Property-based tests (citations resolve; every item has license). Nov 25-28. Dep 1.2, 3.4
+- [x] 4.3 Property-based tests (citations resolve; every item has license). Nov 25-28. Dep 1.2, 3.4 (2026-11-27: citations and refusal in app/test/ask.test.mjs; license records in tests/pipeline/test_validator_properties.py)
 - [ ] 4.4 Final eval on demo device, results committed. Nov 30-Dec 1. Dep 3.5, 4.2
 
 ### WP5 Demo, write-up, submission

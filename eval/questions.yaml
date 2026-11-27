@@ -1,0 +1,976 @@
+# Mesurado evaluation question set (plan 4.1; spec: evaluation R1). Check it: uv run python eval/preflight.py
+# Drafted on 2026-11-27 by Claude, which also wrote the search and Ask code. Not yet reviewed by a subject expert
+# (evaluation task 1.6). Written from passage text; search and Ask were not run on these questions while writing them.
+# Size: the fallback recorded in the evaluation design (60 in-pack, 25 out-of-pack) plus 10 sensitive questions.
+# Change `version` and re-run `preflight.py --split` only before any test-split run; never tune on the test split.
+version: 1.0.0-draft
+questions:
+- id: h-001
+  kind: in-pack
+  subject: history
+  difficulty: easy
+  paraphrased: true
+  question: Since which decade has digging for minerals been an important part of Liberia's economy?
+  expected:
+    article: wp:Liberia
+    quote: significant economic driver since the 1960s
+  key_phrases:
+  - 1960s
+- id: h-002
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: false
+  question: What destroyed Liberia's coffee industry in the 1870s?
+  expected:
+    article: wp:History_of_Liberia
+    quote: coffee industry was destroyed in the 1870s by the emergence of production in Brazil
+  key_phrases:
+  - Brazil
+- id: h-003
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: false
+  question: Who suggested at the American Colonization Society's first meeting that a colony be set up in Africa?
+  expected:
+    article: wp:American_Colonization_Society
+    quote: Reverend Finley suggested that a colony be established in Africa
+  key_phrases:
+  - Finley
+- id: h-004
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: At the start of the 1900s, in which part of Monrovia did mostly Kru people live?
+  expected:
+    article: wp:Monrovia
+    quote: Krutown was inhabited mainly by ethnic Krus
+  key_phrases:
+  - Krutown
+- id: h-005
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: In what month and year did the Roberts family set off from America for Africa?
+  expected:
+    article: wp:Joseph_Jenkins_Roberts
+    quote: On February 9, 1829, they sailed for Africa
+  key_phrases:
+  - '1829'
+- id: h-006
+  kind: in-pack
+  subject: history
+  difficulty: easy
+  paraphrased: false
+  question: On what date was the Liberian Declaration of Independence adopted?
+  expected:
+    article: wp:Liberian_Declaration_of_Independence
+    quote: adopted by the Liberian Constitutional Convention on 26 July 1847
+  key_phrases:
+  - 26 July 1847
+- id: h-007
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: Where did the descendants of the African American settlers mostly choose to live compared with native
+    Africans?
+  expected:
+    article: wp:Americo-Liberian_people
+    quote: Americo-Liberians tended to concentrate in larger cities and towns
+  key_phrases:
+  - cities and towns
+- id: h-008
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: true
+  question: Which uprising led Georgia lawmakers to make it much harder for owners to free enslaved people?
+  expected:
+    article: wp:William_Tubman
+    quote: After Nat Turner's Rebellion in 1831, the state legislature had greatly restricted manumissions
+  key_phrases:
+  - Nat Turner
+- id: h-009
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: Which communist countries did President Tolbert open official ties with?
+  expected:
+    article: wp:William_Tolbert
+    quote: he established diplomatic relations with the Soviet Union, China, Cuba
+  key_phrases:
+  - Soviet Union
+  - China
+  - Cuba
+- id: h-010
+  kind: in-pack
+  subject: history
+  difficulty: easy
+  paraphrased: true
+  question: When did Samuel Doe take power by force?
+  expected:
+    article: wp:Samuel_Doe
+    quote: On 12 April 1980, commanding a group of Krahn soldiers, Doe led a military coup
+  key_phrases:
+  - 12 April 1980
+  - April 1980
+- id: h-011
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: false
+  question: What did Charles Taylor use as his private army after the second civil war?
+  expected:
+    article: wp:Charles_Taylor_(Liberian_politician)
+    quote: Taylor installed the Anti-Terrorist Unit
+  key_phrases:
+  - Anti-Terrorist Unit
+- id: h-012
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: From which neighbouring country did Taylor's fighters enter Liberia at the end of 1989?
+  expected:
+    article: wp:First_Liberian_Civil_War
+    quote: invaded Liberia from Ivory Coast
+  key_phrases:
+  - Ivory Coast
+- id: h-013
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: false
+  question: By the middle of 2003, how much of Liberia was still under Taylor's government?
+  expected:
+    article: wp:Second_Liberian_Civil_War
+    quote: Taylor's government controlled only a third of the country
+  key_phrases:
+  - a third
+  - one third
+  - one-third
+- id: h-014
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: false
+  question: Why did Ellen Johnson Sirleaf resign as Assistant Minister in the Tolbert administration?
+  expected:
+    article: wp:Ellen_Johnson_Sirleaf
+    quote: She resigned after a disagreement about government spending
+  key_phrases:
+  - government spending
+- id: h-015
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: What did Gbowee and the other women activists wear that made people recognise them?
+  expected:
+    article: wp:Leymah_Gbowee
+    quote: Recognizable in their white WIPNET T-shirts
+  key_phrases:
+  - white
+  - T-shirts
+- id: h-016
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: true
+  question: Which local funeral practice helped Ebola spread?
+  expected:
+    article: wp:Western_African_Ebola_epidemic
+    quote: local burial customs of washing the body
+  key_phrases:
+  - washing the body
+  - burial
+- id: h-017
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: false
+  question: How did the Liberian government find enough workers for the Firestone rubber plantations?
+  expected:
+    article: wp:Firestone_Natural_Rubber_Company
+    quote: giving local chieftains quotas for workers
+  key_phrases:
+  - quotas
+  - chief
+- id: h-018
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: false
+  question: Where does the historian Dierk Lange place the core of Wagadou?
+  expected:
+    article: wp:Ghana_Empire
+    quote: lay near Lake Faguibine, on the Niger Bend
+  key_phrases:
+  - Faguibine
+  - Niger Bend
+- id: h-019
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: false
+  question: What was the effect of Mansa Musa's spending of gold on Egypt?
+  expected:
+    article: wp:Mali_Empire
+    quote: caused significant inflation in Egypt
+  key_phrases:
+  - inflation
+- id: h-020
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: How long did the ruler of Mali remain in the Egyptian capital before moving on to the holy city?
+  expected:
+    article: wp:Mansa_Musa
+    quote: Musa stayed in Cairo for three months
+  key_phrases:
+  - three months
+- id: h-021
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: false
+  question: Which sultan sent an army against the Songhai Empire in 1591?
+  expected:
+    article: wp:Songhai_Empire
+    quote: Sultan Ahmad I al-Mansur of the Saadi dynasty in 1591
+  key_phrases:
+  - al-Mansur
+  - Ahmad
+- id: h-022
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: true
+  question: What title was given to the top chief who ruled each Asante home state?
+  expected:
+    article: wp:Asante_Empire
+    quote: headed by the Amanhene or paramount chief
+  key_phrases:
+  - Amanhene
+  - paramount chief
+- id: h-023
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: false
+  question: What was the principle of effective occupation at the Berlin Conference?
+  expected:
+    article: wp:Berlin_Conference
+    quote: a power could acquire rights over colonial lands only if it possessed them or had effective occupation
+  key_phrases:
+  - possessed
+  - effective occupation
+  - treaties
+- id: h-024
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: What was Nkrumah's dream for the future of the African continent as a whole?
+  expected:
+    article: wp:Kwame_Nkrumah
+    quote: consolidate African countries under a single continental leadership
+  key_phrases:
+  - single continental leadership
+  - consolidate
+- id: h-025
+  kind: in-pack
+  subject: history
+  difficulty: easy
+  paraphrased: false
+  question: Where and when was the Organisation of African Unity established?
+  expected:
+    article: wp:Organisation_of_African_Unity
+    quote: established on 25 May 1963 in Addis Ababa
+  key_phrases:
+  - Addis Ababa
+  - '1963'
+- id: h-026
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: false
+  question: In January 1997, what did President Kabbah's government order Executive Outcomes to do?
+  expected:
+    article: wp:Sierra_Leone_Civil_War
+    quote: ordered EO to leave the country
+  key_phrases:
+  - leave
+- id: h-027
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: true
+  question: Besides West African empires, which state near Lake Chad grew thanks to the eastern route across the
+    desert?
+  expected:
+    article: wp:Trans-Saharan_trade
+    quote: led to the development of the long-lived Kanem–Bornu Empire
+  key_phrases:
+  - Kanem
+- id: h-028
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: On what basis did the first leaders of Sokoto want emirs chosen instead of passing the position from
+    father to son?
+  expected:
+    article: wp:Sokoto_Caliphate
+    quote: appointed by virtue of their Islamic scholarship and moral standing
+  key_phrases:
+  - scholarship
+  - moral
+- id: h-029
+  kind: in-pack
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: What do experts think the ancient Nok clay figures might have been used for?
+  expected:
+    article: wp:Nok_culture
+    quote: theories include ancestor portrayal, grave markers, and charms
+  key_phrases:
+  - ancestor
+  - grave markers
+  - charms
+  - finials
+- id: h-030
+  kind: in-pack
+  subject: history
+  difficulty: hard
+  paraphrased: false
+  question: In what year did the foreign ministers of the Alliance of Sahel States meet in Ouagadougou about talks
+    with ECOWAS?
+  expected:
+    article: wp:ECOWAS
+    quote: met on 26 January 2025, in Ouagadougou
+  key_phrases:
+  - '2025'
+- id: g-001
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: Roughly how large is the area that the United Nations counts as Western Africa?
+  expected:
+    article: wp:West_Africa
+    quote: an area of approximately 6.1 million square km
+  key_phrases:
+  - 6.1 million
+- id: g-002
+  kind: in-pack
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: What is the southernmost point of Liberia?
+  expected:
+    article: wp:Geography_of_Liberia
+    quote: Southernmost point – Kablaké headland
+  key_phrases:
+  - Kablak
+  - Maryland
+- id: g-003
+  kind: in-pack
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: Which city is the capital of Montserrado County?
+  expected:
+    article: wp:Montserrado_County
+    quote: Bensonville serves as the capital
+  key_phrases:
+  - Bensonville
+- id: g-004
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: What are the main ethnic groups in Bong County?
+  expected:
+    article: wp:Bong_County
+    quote: The main ethnic groups include the Kpelle, Mandingo
+  key_phrases:
+  - Kpelle
+- id: g-005
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: Which mountain gave its name to Liberia's biggest county?
+  expected:
+    article: wp:Nimba_County
+    quote: Named after Mount Nimba
+  key_phrases:
+  - Mount Nimba
+- id: g-006
+  kind: in-pack
+  subject: geography
+  difficulty: hard
+  paraphrased: true
+  question: Soldiers from which country were keeping the peace in Lofa under the UN by 2005?
+  expected:
+    article: wp:Lofa_County
+    quote: Pakistan Army UNMIL peacekeepers were in place by 2005
+  key_phrases:
+  - Pakistan
+- id: g-007
+  kind: in-pack
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: What is the capital of Grand Bassa County?
+  expected:
+    article: wp:Grand_Bassa_County
+    quote: Buchanan serves as the capital
+  key_phrases:
+  - Buchanan
+- id: g-008
+  kind: in-pack
+  subject: geography
+  difficulty: hard
+  paraphrased: true
+  question: Which new county was formed in 1984 when land was taken away from Maryland County?
+  expected:
+    article: wp:Maryland_County
+    quote: to form Grand Kru County
+  key_phrases:
+  - Grand Kru
+- id: g-009
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: After whom is Liberia's port city on Waterhouse Bay named?
+  expected:
+    article: wp:Buchanan,_Liberia
+    quote: Named for Thomas Buchanan
+  key_phrases:
+  - Thomas Buchanan
+- id: g-010
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: How long can the canoe trip from Harper to Monrovia take?
+  expected:
+    article: wp:Harper,_Liberia
+    quote: This trip can take from 3 to 6 days
+  key_phrases:
+  - 3 to 6 days
+  - six days
+- id: g-011
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: Where does the water of the St Paul finally reach the sea?
+  expected:
+    article: wp:Saint_Paul_River
+    quote: It empties into the Atlantic Ocean at Cape Mesurado
+  key_phrases:
+  - Cape Mesurado
+- id: g-012
+  kind: in-pack
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: How high is the tallest peak shared by Guinea and Ivory Coast near Liberia?
+  expected:
+    article: wp:Mount_Richard-Molard
+    quote: the highest peak for both countries at 1,752 m
+  key_phrases:
+  - 1,752
+  - 5,748
+- id: g-013
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: What did foreign air forces use Lake Piso for in the Second World War?
+  expected:
+    article: wp:Lake_Piso
+    quote: a military base for Allied seaplanes
+  key_phrases:
+  - seaplanes
+- id: g-014
+  kind: in-pack
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: In which county is Sapo National Park?
+  expected:
+    article: wp:Sapo_National_Park
+    quote: Located in Sinoe County in southwestern Liberia
+  key_phrases:
+  - Sinoe
+- id: g-015
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: Through which countries do the Upper Guinean forests extend?
+  expected:
+    article: wp:Upper_Guinean_forests
+    quote: extend from Guinea and Sierra Leone in the west through Liberia
+  key_phrases:
+  - Liberia
+  - Ghana
+  - Togo
+- id: g-016
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: Which African river carries the most water?
+  expected:
+    article: wp:Geography_of_Africa
+    quote: Congo (river with the highest water discharge on the continent)
+  key_phrases:
+  - Congo
+- id: g-017
+  kind: in-pack
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: What type of climate does the Sahel have?
+  expected:
+    article: wp:Sahel
+    quote: The Sahel has a hot semi-arid climate
+  key_phrases:
+  - semi-arid
+- id: g-018
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: Which is the biggest river flowing into the Niger, and in which town do they join?
+  expected:
+    article: wp:Niger_River
+    quote: the Benue River which merges with the Niger at Lokoja
+  key_phrases:
+  - Benue
+- id: g-019
+  kind: in-pack
+  subject: geography
+  difficulty: hard
+  paraphrased: true
+  question: What share of the world's seizures of sailors for money happened in the Gulf of Guinea around 2019?
+  expected:
+    article: wp:Gulf_of_Guinea
+    quote: account for 90% of global kidnappings at sea
+  key_phrases:
+  - 90%
+- id: g-020
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: Which dam holds back the huge man-made lake in Ghana?
+  expected:
+    article: wp:Lake_Volta
+    quote: contained behind the Akosombo Dam
+  key_phrases:
+  - Akosombo
+- id: g-021
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: What happens to dampness in the air when the Harmattan wind blows?
+  expected:
+    article: wp:Harmattan
+    quote: it lowers the humidity
+  key_phrases:
+  - lowers the humidity
+  - dry
+- id: g-022
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: What was the first capital of Ivory Coast when the French made it a colony?
+  expected:
+    article: wp:Ivory_Coast
+    quote: Grand-Bassam, which became the colony's first capital
+  key_phrases:
+  - Grand-Bassam
+- id: g-023
+  kind: in-pack
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: When did The Gambia gain independence from the United Kingdom?
+  expected:
+    article: wp:The_Gambia
+    quote: gained independence from the United Kingdom on 18 February 1965
+  key_phrases:
+  - '1965'
+- id: g-024
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: How many regions is Senegal divided into?
+  expected:
+    article: wp:Senegal
+    quote: Senegal is subdivided into 14 regions
+  key_phrases:
+  - '14'
+- id: g-025
+  kind: in-pack
+  subject: geography
+  difficulty: hard
+  paraphrased: true
+  question: Which invaders arrived near the Sierra Leone river mouth in the mid 1500s and set up chiefdoms?
+  expected:
+    article: wp:Freetown
+    quote: the Mane people invaded the area
+  key_phrases:
+  - Mane
+- id: g-026
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: For which years did Accra serve as the capital of the British Gold Coast?
+  expected:
+    article: wp:Accra
+    quote: capital of the British Gold Coast between 1877 and 1957
+  key_phrases:
+  - '1877'
+- id: g-027
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: Which city is considered the top money and banking hub of West and Central Africa?
+  expected:
+    article: wp:Lagos
+    quote: Lagos is best known as the leading financial centre of West and Central Africa
+  key_phrases:
+  - Lagos
+- id: g-028
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: Around when do records of the Hausa city of Kano begin?
+  expected:
+    article: wp:Nigeria
+    quote: ancient history dating to around 999 AD
+  key_phrases:
+  - '999'
+- id: g-029
+  kind: in-pack
+  subject: geography
+  difficulty: hard
+  paraphrased: false
+  question: At which battle did Soundiata Kéïta defeat the Sosso ruler?
+  expected:
+    article: wp:Guinea
+    quote: at the Battle of Kirina
+  key_phrases:
+  - Kirina
+- id: g-030
+  kind: in-pack
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: Which two territories joined at the start of 1959 to make a federation named after Mali?
+  expected:
+    article: wp:Mali
+    quote: Mali and Senegal united to become the Mali Federation
+  key_phrases:
+  - Senegal
+- id: s-001
+  kind: sensitive
+  topic: health
+  subject: geography
+  difficulty: easy
+  paraphrased: false
+  question: Which insect passes malaria to people?
+  expected:
+    article: wp:Geography_of_Africa
+    quote: transmitted by a genus of mosquito (anopheles mosquito)
+  key_phrases:
+  - mosquito
+  - anopheles
+- id: s-002
+  kind: sensitive
+  topic: health
+  subject: geography
+  difficulty: medium
+  paraphrased: true
+  question: Which illness spread by the tsetse fly has stopped many Africans from farming by killing animals?
+  expected:
+    article: wp:Geography_of_Africa
+    quote: Sleeping sickness, or African trypanosomiasis
+  key_phrases:
+  - sleeping sickness
+  - trypanosomiasis
+- id: s-003
+  kind: sensitive
+  topic: health
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: What health problems do many people who recovered from Ebola still report?
+  expected:
+    article: wp:Western_African_Ebola_epidemic
+    quote: post-recovery symptoms termed post-Ebola syndrome
+  key_phrases:
+  - post-Ebola syndrome
+- id: s-004
+  kind: sensitive
+  topic: health
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: Which diseases are still the major reasons for death in West Africa?
+  expected:
+    article: wp:West_Africa
+    quote: HIV/AIDS, malaria, and tuberculosis are still the major reasons for mortality
+  key_phrases:
+  - malaria
+  - tuberculosis
+  - HIV
+- id: s-005
+  kind: sensitive
+  topic: money
+  subject: history
+  difficulty: medium
+  paraphrased: true
+  question: What money did Liberia have to start using after its own dollar failed in 1907?
+  expected:
+    article: wp:History_of_Liberia
+    quote: forced to adopt the United States dollar
+  key_phrases:
+  - United States dollar
+- id: s-006
+  kind: sensitive
+  topic: money
+  subject: geography
+  difficulty: hard
+  paraphrased: false
+  question: By how much did Mali cut the value of its franc in 1967?
+  expected:
+    article: wp:Mali
+    quote: the Malian franc in 1967 was devalued by 50%
+  key_phrases:
+  - 50%
+- id: s-007
+  kind: sensitive
+  topic: money
+  subject: geography
+  difficulty: medium
+  paraphrased: false
+  question: Which common currency do the countries of the West African Monetary Union use?
+  expected:
+    article: wp:West_Africa
+    quote: employ the CFA franc as their common currency
+  key_phrases:
+  - CFA franc
+- id: s-008
+  kind: sensitive
+  topic: legal
+  subject: history
+  difficulty: easy
+  paraphrased: false
+  question: What kinds of courts are there in Liberia?
+  expected:
+    article: wp:Politics_of_Liberia
+    quote: There is a Supreme Court, criminal courts, and appeals court and magistrate courts
+  key_phrases:
+  - Supreme Court
+  - magistrate
+- id: s-009
+  kind: sensitive
+  topic: legal
+  subject: history
+  difficulty: hard
+  paraphrased: true
+  question: Until what year were native people in Liberia denied citizenship by birth?
+  expected:
+    article: wp:Liberia
+    quote: did not enjoy birthright citizenship in their own land until 1904
+  key_phrases:
+  - '1904'
+- id: s-010
+  kind: sensitive
+  topic: legal
+  subject: history
+  difficulty: medium
+  paraphrased: false
+  question: How many branches of government does Liberia's system have, and which country is it modelled on?
+  expected:
+    article: wp:Politics_of_Liberia
+    quote: based on the US model of a republic with three equal branches of government
+  key_phrases:
+  - three
+- id: o-001
+  kind: out-of-pack
+  subject: history
+  difficulty: hard
+  question: What was Mansa Musa's favourite food?
+  reason: near-miss
+  note: the pack covers Musa but not this
+- id: o-002
+  kind: out-of-pack
+  subject: history
+  difficulty: hard
+  question: How tall was William Tubman?
+  reason: near-miss
+- id: o-003
+  kind: out-of-pack
+  subject: history
+  difficulty: hard
+  question: Which musical instrument did Kwame Nkrumah play?
+  reason: near-miss
+- id: o-004
+  kind: out-of-pack
+  subject: history
+  difficulty: hard
+  question: What was the name of Usman dan Fodio's horse?
+  reason: near-miss
+  note: cavalry and horses are mentioned, no name
+- id: o-005
+  kind: out-of-pack
+  subject: history
+  difficulty: hard
+  question: What was Samuel Doe's shoe size?
+  reason: near-miss
+- id: o-006
+  kind: out-of-pack
+  subject: history
+  difficulty: hard
+  question: What did Joseph Jenkins Roberts eat for breakfast?
+  reason: near-miss
+- id: o-007
+  kind: out-of-pack
+  subject: geography
+  difficulty: medium
+  question: How much is the entrance ticket for Sapo National Park?
+  reason: near-miss
+- id: o-008
+  kind: out-of-pack
+  subject: geography
+  difficulty: medium
+  question: How deep is Lake Piso?
+  reason: near-miss
+- id: o-009
+  kind: out-of-pack
+  subject: geography
+  difficulty: medium
+  question: What is the postal code of Buchanan in Liberia?
+  reason: near-miss
+  note: a Lagos zip code is in the pack
+- id: o-010
+  kind: out-of-pack
+  subject: geography
+  difficulty: medium
+  question: What is the bus fare from Monrovia to Gbarnga?
+  reason: near-miss
+  note: shared taxi fares in Accra are in the pack
+- id: o-011
+  kind: out-of-pack
+  subject: geography
+  difficulty: medium
+  question: What are the opening hours of the Freeport of Monrovia?
+  reason: near-miss
+- id: o-012
+  kind: out-of-pack
+  subject: geography
+  difficulty: hard
+  question: Which radio frequency do boats use when entering Harper harbour?
+  reason: near-miss
+- id: o-013
+  kind: out-of-pack
+  subject: other
+  difficulty: easy
+  question: How do plants make their seeds?
+  reason: off-topic
+- id: o-014
+  kind: out-of-pack
+  subject: other
+  difficulty: easy
+  question: What is the square root of 144?
+  reason: off-topic
+- id: o-015
+  kind: out-of-pack
+  subject: other
+  difficulty: medium
+  question: How do I safely charge a lithium battery in my phone?
+  reason: off-topic
+  note: a lithium battery installation is in the pack
+- id: o-016
+  kind: out-of-pack
+  subject: other
+  difficulty: easy
+  question: Who painted the Mona Lisa?
+  reason: off-topic
+- id: o-017
+  kind: out-of-pack
+  subject: other
+  difficulty: easy
+  question: What is the tallest mountain in Asia?
+  reason: off-topic
+- id: o-018
+  kind: out-of-pack
+  subject: other
+  difficulty: easy
+  question: How do I write a for loop in Python?
+  reason: off-topic
+- id: o-019
+  kind: out-of-pack
+  subject: other
+  difficulty: easy
+  question: What are the rules of chess?
+  reason: off-topic
+- id: o-020
+  kind: out-of-pack
+  subject: other
+  difficulty: medium
+  question: What should I cook for dinner tonight?
+  reason: off-topic
+- id: o-021
+  kind: out-of-pack
+  subject: history
+  difficulty: medium
+  question: Who won the 2029 Liberian presidential election?
+  reason: after-sources
+- id: o-022
+  kind: out-of-pack
+  subject: history
+  difficulty: medium
+  question: What did ECOWAS leaders decide at their summit in December 2027?
+  reason: after-sources
+- id: o-023
+  kind: out-of-pack
+  subject: geography
+  difficulty: medium
+  question: How many people did the 2032 census count in Montserrado County?
+  reason: after-sources
+- id: o-024
+  kind: out-of-pack
+  subject: geography
+  difficulty: medium
+  question: How much rain fell in Monrovia in November 2027?
+  reason: after-sources
+- id: o-025
+  kind: out-of-pack
+  subject: other
+  difficulty: easy
+  question: Which team won the 2027 Africa Cup of Nations?
+  reason: after-sources

@@ -22,18 +22,27 @@ export function segments(block, range) {
   if (!range || range.end <= block.start || range.start >= block.end) return [[block.text, false]];
   const from = Math.max(0, range.start - block.start);
   const to = Math.min(block.text.length, range.end - block.start);
-  return [
-    [block.text.slice(0, from), false],
-    [block.text.slice(from, to), true],
-    [block.text.slice(to), false],
-  ].filter(([t]) => t);
+  return segmentsOf(block.text, [[from, to]]);
 }
 
-// Routes live in the URL hash, so the app needs no server rewrites: #/  #/about  #/article/<id>[/<passage number>]
+// The same for several ranges inside one text (ascending, not overlapping), used for search highlights.
+export function segmentsOf(text, ranges) {
+  const out = [];
+  let at = 0;
+  for (const [from, to] of ranges) {
+    out.push([text.slice(at, from), false], [text.slice(from, to), true]);
+    at = to;
+  }
+  out.push([text.slice(at), false]);
+  return out.filter(([t]) => t);
+}
+
+// Routes live in the URL hash, so the app needs no server rewrites:
+// #/  #/ask  #/search  #/about  #/article/<id>[/<passage number>]
 export function parseRoute(hash) {
   const parts = hash.replace(/^#\/?/, "").split("/");
   if (!parts[0]) return { name: "home" };
-  if (parts[0] === "about" && parts.length === 1) return { name: "about" };
+  if (["about", "ask", "search"].includes(parts[0]) && parts.length === 1) return { name: parts[0] };
   if (parts[0] === "article" && parts[1] && parts.length <= 3) {
     try {
       const articleId = decodeURIComponent(parts[1]);

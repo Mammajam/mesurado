@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SPECS = ROOT / ".kiro" / "specs"
-TEST_DIRS = [ROOT / "tests"]
+TEST_DIRS = [ROOT / "tests", ROOT / "app" / "test"]
 OUT = ROOT / "docs" / "test-checklist.md"
 
 _REQ = re.compile(r"^###\s+R(\d+[a-z]?)\.\s+(.*)$")
@@ -85,7 +85,10 @@ def doc_refs(docstring: str, spec: str) -> set[str]:
 
 
 def module_docstring(path: Path) -> str:
+    """The Python module docstring, or for a JavaScript test the // comment lines at the top of the file."""
     text = path.read_text(encoding="utf-8", errors="replace")
+    if path.suffix == ".mjs":
+        return re.match(r"(?://.*\n)*", text).group(0)
     m = re.match(r'\s*(?:#.*\n\s*)*(?:"""(.*?)"""|\'\'\'(.*?)\'\'\')', text, re.S)
     return (m.group(1) or m.group(2) or "") if m else ""
 
@@ -93,7 +96,7 @@ def module_docstring(path: Path) -> str:
 def collect_tests(dirs: list[Path] = TEST_DIRS) -> list[tuple[str, str]]:
     out = []
     for d in dirs:
-        for p in sorted(d.rglob("test_*.py")):
+        for p in sorted([*d.rglob("test_*.py"), *d.rglob("*.test.mjs")]):
             out.append((p.relative_to(ROOT).as_posix(), module_docstring(p)))
     return out
 

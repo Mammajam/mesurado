@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0-untuned",
+  "note": "Starting values chosen on 2026-11-27 from a development probe (eval/results/ask-probe.md). Not tuned on the evaluation question set (ask-mode task 5).",
+  "mode": "keyword",
+  "threshold": { "keyword": 0.7, "hybrid": 0.7 },
+  "relatedFloor": 0.3,
+  "searchLimit": 8,
+  "maxExtracts": 3,
+  "maxPassages": 3,
+  "sentenceScoreMin": 0.8,
+  "neighbourRatio": 0.8,
+  "extraRatio": 0.9,
+  "maxQuestionChars": 300
+}

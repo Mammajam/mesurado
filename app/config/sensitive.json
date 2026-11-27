@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "note": "This touches money, health or law. These are passages from the pack, not advice. Ask a qualified professional before you act.",
+  "topics": {
+    "money": {
+      "subjects": [],
+      "terms": ["money", "bank", "loan", "loans", "debt", "interest rate", "invest", "investment", "savings", "insurance", "mortgage", "credit"]
+    },
+    "health": {
+      "subjects": [],
+      "terms": ["health", "disease", "illness", "symptom", "symptoms", "treatment", "medicine", "dose", "dosage", "doctor", "drug", "vaccine", "infection", "fever", "malaria", "ebola", "cholera", "diagnosis"]
+    },
+    "legal": {
+      "subjects": [],
+      "terms": ["law", "legal", "illegal", "lawyer", "court", "contract", "lawsuit", "sue", "arrest", "crime", "sentence", "rights"]
+    }
+  }
+}

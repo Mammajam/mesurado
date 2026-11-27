@@ -1,7 +1,10 @@
 // App shell: first-run download, routes and screens (plan 3.1, 3.2). Pack text is only ever set as text, never HTML.
 import { articleHref, foldTitle, parseRoute, segments, toBlocks } from "./article.js";
+import { askScreen } from "./ask-screen.js";
+import { el } from "./dom.js";
 import { savePack } from "./offline.js";
 import { openPack, passageRange } from "./pack.js";
+import { searchScreen } from "./search-screen.js";
 
 const main = document.getElementById("main");
 const status = document.getElementById("status");
@@ -10,12 +13,6 @@ let installPrompt = null;
 let filter = "";
 let renderId = 0;
 let offlineNote = "";
-
-function el(tag, props = {}, ...children) {
-  const node = Object.assign(document.createElement(tag), props);
-  node.append(...children.filter((c) => c !== null && c !== false));
-  return node;
-}
 
 function setStatus() {
   status.textContent = [offlineNote, navigator.onLine ? "" : "No network. Mesurado keeps working."].filter(Boolean).join(" ");
@@ -138,6 +135,8 @@ async function render({ moveFocus = false } = {}) {
   }
   try {
     if (route.name === "home") homeScreen();
+    else if (route.name === "ask") show("Ask", askScreen(pack));
+    else if (route.name === "search") show("Search", searchScreen(pack.info));
     else if (route.name === "about") await aboutScreen(id);
     else if (route.name === "article") await articleScreen(route, id);
     else missingScreen();

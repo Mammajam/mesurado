@@ -4,10 +4,15 @@
   "private": true,
   "license": "MIT",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node build.mjs",
     "serve": "node serve.mjs",
     "test": "node --test"
+  },
+  "devDependencies": {
+    "fast-check": "4.10.0"
   }
 }
