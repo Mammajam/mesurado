@@ -58,14 +58,24 @@ export function selectExtract(passage, title, terms, config) {
   return { passageId: passage.id, start, end, text: passage.text.slice(start, end), rank: found[best].rank };
 }
 
+// True if the passage, its article title or its headings mention every year the question names (R3.6).
+function mentionsYears(passage, title, terms) {
+  const years = terms.filter((t) => /^(1\d|20)\d\d$/.test(t.word));
+  if (!years.length) return true;
+  const present = new Set(wordsOf([title, ...(passage.headingPath ?? []), passage.text].join(" ")));
+  return years.every((t) => present.has(t.word));
+}
+
 // Tier 1 answerer. Any later answerer returns the same draft shape and goes through the same gate (R7).
 export function extractiveAnswerer({ hits, passages, terms, config }) {
   const extracts = [];
+  // For choosing sentences, flatten the rarity weights, so one unusual word in the question cannot outweigh the rest.
+  const weighted = terms.map((t) => ({ ...t, weight: t.weight ** (config.termPower ?? 1) }));
   for (const hit of hits) {
     if (extracts.length >= Math.min(config.maxExtracts, config.maxPassages)) break;
     if (hit.relevance < config.threshold[config.mode]) continue;
     const passage = passages.get(hit.passageId);
-    const extract = passage && selectExtract(passage, hit.title, terms, config);
+    const extract = passage && mentionsYears(passage, hit.title, terms) && selectExtract(passage, hit.title, weighted, config);
     // A further quote must match nearly as well as the first, or it only adds noise.
     if (!extract || (extracts.length && extract.rank < config.extraRatio * extracts[0].rank)) continue;
     if (!extracts.some((e) => e.text === extract.text)) extracts.push(extract);
@@ -92,12 +102,16 @@ export function resolveExtracts(drafts, getPassage, articles) {
 }
 
 // Money, health and legal topics (R4): two listed words in one text, or one word in an article of a matching subject.
+// A word also matches with a plural ending, and its singular and plural count as one listed word.
 export function sensitiveTopics(texts, lists) {
   const found = [];
   for (const [topic, { terms, subjects = [] }] of Object.entries(lists.topics)) {
     const matched = texts.some(({ text, subject }) => {
       const line = ` ${wordsOf(text).join(" ")} `;
-      const count = terms.filter((t) => line.includes(` ${wordsOf(t).join(" ")} `)).length;
+      const count = terms.filter((t) => {
+        const term = wordsOf(t).join(" ");
+        return ["", "s", "es"].some((end) => line.includes(` ${term}${end} `));
+      }).length;
       return count >= 2 || (count === 1 && subjects.includes(subject));
     });
     if (matched) found.push(topic);

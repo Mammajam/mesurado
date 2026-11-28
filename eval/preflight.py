@@ -2,6 +2,8 @@
 
     uv run python eval/preflight.py              check the questions and splits against the built pack
     uv run python eval/preflight.py --split      write eval/splits.json from the recorded seed, then check
+    uv run python eval/preflight.py --export F   also write the checked set to F as JSON for the harness, each quote
+                                                 resolved to its passage ids and each question marked with its split
 
 It never runs search or Ask: it only reads the pack, so it is safe to use on the test split.
 Exit code 1 if any check fails; each problem names the question id.
@@ -140,10 +142,22 @@ def check_splits(splits: dict, questions: list[dict], version: str) -> list[str]
     return []
 
 
+def export(questions: list[dict], version: str, splits: dict, passages: dict) -> dict:
+    half = {qid: name for name in ("dev", "test") for qid in splits[name]}
+    rows = []
+    for q in questions:
+        row = {**q, "split": half[q["id"]]}
+        if "expected" in q:
+            row["passages"] = resolve(q["expected"], passages)
+        rows.append(row)
+    return {"version": version, "seed": splits["seed"], "questions": rows}
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--pack", type=Path, default=PACK)
     parser.add_argument("--split", action="store_true", help="write eval/splits.json")
+    parser.add_argument("--export", type=Path, help="write the checked set as JSON")
     ns = parser.parse_args(argv)
     if not (ns.pack / "manifest.json").exists():
         print(f"No pack at {ns.pack}. Build it first: uv run --python 3.12 python -m pipeline.build")
@@ -160,6 +174,9 @@ def main(argv: list[str] | None = None) -> int:
             problems = check_splits(json.loads(SPLITS.read_text(encoding="utf-8")), questions, version)
         else:
             problems = ["splits: eval/splits.json is missing (run with --split)"]
+    if ns.export and not problems:
+        splits = json.loads(SPLITS.read_text(encoding="utf-8"))
+        ns.export.write_text(json.dumps(export(questions, version, splits, passages), ensure_ascii=False), encoding="utf-8")
     for problem in problems:
         print(problem)
     counts = ", ".join(f"{sum(q.get('kind') == k for q in questions)} {k}" for k in MINIMUM)

@@ -7,9 +7,9 @@ Implements: requirements.md (R1 to R7).
 eval/questions.yaml --preflight.py--> resolve quotes to passages in the pack
         |
         v
- harness (Node + Playwright) --loads--> the real app modules (search worker, Ask) in Chrome
+ harness (Node) --loads--> the real app modules (search worker, Ask) in Chrome
         |                                  |-- desktop run: headless Chrome, network allowed or blocked
-        |                                  '-- device run: /bench page on the demo phone, exports JSON
+        |                                  '-- device run: bench.html on the demo phone, saves JSON, scored on the computer
         v
  scorer (rules) -> metrics + Wilson intervals -> eval/results/<date>-<packhash>-<device>.{json,md}
         '-> manual sample sheet (eval/results/manual-sample.csv) -> expert marks -> merged into the report
@@ -21,8 +21,8 @@ eval/
   questions.yaml          the question set (versioned)
   splits.json             dev/test ids from a recorded seed
   preflight.py            checks the questions and splits against the pack; writes splits.json (`--split`)
-  harness/                run.ts, score.ts, report.ts, sweep.ts
-  bench/                  bench page source (shared with the app build, enabled by ?bench=1)
+  harness/                run.mjs (also the sweep), score, report, guards, inpage, chrome, server (.mjs)
+  bench/                  bench.html, bench.js and prepare.mjs; added to the app only by `app/build.mjs --bench`
   results/                reports, sweeps, device logs, manual samples
 ```
 
@@ -75,11 +75,22 @@ The harness refuses to run a sweep on the test split and records which split eac
 writes a table of threshold, answer rate, false-answer rate and over-refusal; the chosen row is written into `ask.json` before the test run.
 
 ## Device run
-- The app build includes a `/bench` route (enabled only with `?bench=1`) that loads the question set, runs each question through the real search and Ask code,
-  records timings with `performance.now()` and outputs, and exports a JSON file through a download or a `fetch` to the dev laptop on the same Wi-Fi **only
-  before airplane mode is turned on**; for the offline proof the final run saves JSON to local storage and exports after.
-- For airplane-mode proof the phone is put in airplane mode, `/bench` runs the full set and the demo flow, and the network request log (from the service worker) shows zero requests.
-- The desktop run uses Playwright with `context.setOffline(true)` and request interception to assert zero requests.
+Steps for a person: [docs/device-run.md](../../../docs/device-run.md).
+- `node app/build.mjs --bench` adds `bench.html` to the app before the service worker lists its files, so the page also
+  opens with no network. A normal build does not contain it. The build records the commit, whether files differ from it,
+  the pack hash and the questions (ids, text and split only; expected answers stay on the computer). This replaces the
+  earlier plan of a `?bench=1` route, so the app's own code has no benchmark mode.
+- The page runs the demo flow in a frame, then every question of one half twice (a new search worker for the second
+  pass), through the same functions as the desktop run (`eval/harness/inpage.mjs`). It keeps a copy of the result in
+  local storage and offers it as a download. Nothing is sent anywhere.
+- Offline proof: the service worker logs every request it does not answer from the cache. The page clears the log, asks
+  for a file that does not exist before and after the run, and reads the log. PASS needs: the browser reports no network
+  and both test requests fail; the log holds both, from the same worker, with nothing dropped; no other entry; every demo
+  step passes. It cannot see requests the browser makes without the service worker.
+- `run.mjs --device FILE` checks the file (pack hash, question version, exactly one half; for the test half also a final
+  run, a committed build, tuned settings and the network off), scores it on the computer and writes the report.
+- The desktop run drives the installed Chrome over its DevTools protocol, with no added packages. After the first load the local server drops and records
+  every request, the page is reloaded and the flow and questions run again; the app must have asked for nothing. Chrome resolves no host but this computer.
 
 ## Report format (Markdown, generated)
 Header (commit, pack hash, config versions, device, browser, date, mode), counts of articles, passages, questions and events, validator result, then the metric table with intervals,

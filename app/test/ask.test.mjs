@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import fc from "fast-check";
-import { ask, checkQuestion, decide, resolveExtracts, searchQuery, sensitiveTopics } from "../src/ask.js";
+import { ask, checkQuestion, decide, extractiveAnswerer, resolveExtracts, searchQuery, sensitiveTopics } from "../src/ask.js";
 import { openPack } from "../src/pack.js";
 import { createSearch } from "../src/search.js";
 import { sentences } from "../src/sentences.js";
@@ -125,6 +125,27 @@ test("the professional note needs two listed words, so a river bank does not tri
   assert.deepEqual(topics("The bank gave a loan."), ["money"]);
   assert.deepEqual(topics("Malaria is a disease."), ["health"]);
   assert.deepEqual(topics("The court applied the law."), ["legal"]);
+  assert.deepEqual(topics("There are criminal courts and magistrate courts."), ["legal"]);
+  assert.deepEqual(topics("The banks gave loans."), ["money"]);
+  // One word in two forms is still one word.
+  assert.deepEqual(topics("A loan, then more loans."), []);
+  assert.deepEqual(topics("The court sat beside other courts."), []);
+});
+
+test("a passage that does not mention a year in the question is not quoted", () => {
+  const input = setUp({ texts: ["Monrovia held the cup in 2010."], hits: [{ n: 0, relevance: 1 }], licensed: true, terms: [] });
+  const ofYear = (year) => decide({ ...input, question: `Who held the cup in ${year}?`,
+    terms: ["cup", year].map((w) => ({ word: w, weight: 2, forms: [w] })) });
+  assert.equal(ofYear("2010").kind, "answer");
+  assert.equal(ofYear("2027").kind, "refusal");
+});
+
+test("flatter weights let a sentence through when one rare question word is missing from it", () => {
+  const passage = { id: "p", headingPath: [], text: "The coffee industry was destroyed by Brazil." };
+  const terms = [["coffee", 2], ["industry", 2], ["destroyed", 2], ["lawmakers", 4]].map(([w, weight]) => ({ word: w, weight, forms: [w] }));
+  const found = (termPower) => extractiveAnswerer({ hits: [{ passageId: "p", relevance: 1, title: "Liberia" }],
+    passages: new Map([["p", passage]]), terms, config: { ...config, sentenceScoreMin: 0.7, termPower } }).length;
+  assert.deepEqual([found(1), found(0.25)], [0, 1]);
 });
 
 async function realEngine() {

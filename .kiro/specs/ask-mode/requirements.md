@@ -39,6 +39,7 @@ Glossary
 3. THE check in R3.1 SHALL run in code before rendering and SHALL NOT depend on a prompt or on search being correct.
 4. IF the best hit's `relevance` is below the threshold, THEN THE app SHALL show the refusal "The pack does not cover this question" and SHALL NOT show any extract as an answer.
 5. THE refusal SHALL offer up to 5 related articles from the search results and a button to search the same words.
+6. IF the question names a four-digit year, THEN THE app SHALL NOT quote a passage unless that passage, its article title or its headings mention the year.
 
 ### R4. Sensitive topics
 1. WHEN the question or the retrieved passages concern money, health or legal matters, THE answer card SHALL show a fixed note to consult a qualified professional, in addition to the extracts.

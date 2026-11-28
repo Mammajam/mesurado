@@ -1,10 +1,12 @@
 // Build the PWA into app/dist (plan 3.1): shell files, icons, one versioned copy of the pack, and the service worker.
 //   node app/build.mjs [pack directory]        default: pipeline/out/dev
+//   node app/build.mjs --bench                 also add the device benchmark page, bench.html (needs uv and git)
 // The same sources and pack give byte-identical output. No dependencies.
 import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { addBench } from "../eval/bench/prepare.mjs";
 import { iconPng } from "./icon.mjs";
 
 const APP = dirname(fileURLToPath(import.meta.url));
@@ -13,7 +15,7 @@ const PACK_FILES = ["meta.json", "manifest.json", "passages.jsonl", "attribution
 
 const sha = (data) => createHash("sha256").update(data).digest("hex");
 
-export function build({ pack = join(APP, "..", "pipeline", "out", "dev"), out = join(APP, "dist") } = {}) {
+export function build({ pack = join(APP, "..", "pipeline", "out", "dev"), out = join(APP, "dist"), bench = false } = {}) {
   if (!existsSync(join(pack, "meta.json"))) {
     throw new Error(`No pack at ${pack}. Build it first: uv run --python 3.12 python -m pipeline.build`);
   }
@@ -45,6 +47,8 @@ export function build({ pack = join(APP, "..", "pipeline", "out", "dev"), out = 
   };
   writeFileSync(join(out, "pack.json"), JSON.stringify(packInfo));
 
+  if (bench) addBench(out, resolve(pack)); // before the shell is listed, so the page also works with no network
+
   // Everything outside pack/ is the shell. sw.js is excluded: the browser checks it for updates itself.
   const shell = readdirSync(out, { recursive: true, withFileTypes: true })
     .filter((d) => d.isFile())
@@ -62,7 +66,9 @@ export function build({ pack = join(APP, "..", "pipeline", "out", "dev"), out = 
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
-  const r = build(process.argv[2] ? { pack: resolve(process.argv[2]) } : {});
+  const argv = process.argv.slice(2);
+  const pack = argv.find((a) => !a.startsWith("--"));
+  const r = build({ pack: pack && resolve(pack), bench: argv.includes("--bench") });
   console.log(`shell ${r.shellVersion}: ${r.shell.length} files, ${(r.shellBytes / 1024).toFixed(1)} KB`);
   console.log(`pack  ${r.pack.version}: ${r.pack.files.length} files, ${(r.pack.bytes / 1e6).toFixed(2)} MB`);
   console.log(r.out);

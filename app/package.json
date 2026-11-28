@@ -10,6 +10,7 @@
   "scripts": {
     "build": "node build.mjs",
     "serve": "node serve.mjs",
+    "eval": "node ../eval/harness/run.mjs",
     "test": "node --test"
   },
   "devDependencies": {

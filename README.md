@@ -15,8 +15,8 @@ Entry for Kiroween 2026, Resurrection track. The plan and the architecture are i
 | Images, pack size and speed on the demo phone | not started |
 | App shell (installable, offline cache) and article reader with passage highlight and attribution | working in a desktop browser; not yet tested on the demo phone |
 | Keyword search (worker, typeahead, highlighted passages) | working in a desktop browser; meaning-based search not built |
-| Ask (quotes with citations, refuses when the pack does not cover a question) | working in a desktop browser; thresholds not yet tuned |
-| Evaluation (question set, harness, results) | not started |
+| Ask (quotes with citations, refuses when the pack does not cover a question) | working in a desktop browser; tuned on the dev half, weak on reworded questions |
+| Evaluation (question set, harness, results, phone benchmark page) | dev half run on a desktop computer; no phone run or final run yet |
 | Map, timeline and quiz screens | cut on 2026-11-27 |
 
 ## Build the content pack
@@ -79,18 +79,36 @@ npm test --prefix app
 Ask uses no generative model. It searches the pack, refuses if the best passage matches too little of the question, and
 otherwise quotes sentences word for word. A check in code ([app/src/ask.js](app/src/ask.js), `resolveExtracts`) drops any
 quote it cannot find in a licensed article. Keyword matching can still quote a sentence that shares the question's words
-but does not answer it; see [the development probe](eval/results/ask-probe.md). Settings are in
+but does not answer it, and Ask often refuses questions worded differently from the pack; see
+[the tuning record](eval/results/ask-tuning.md). Settings are in
 [app/config/](app/config/).
 
 ## Evaluation questions
 
 [eval/questions.yaml](eval/questions.yaml) holds 60 in-pack, 25 out-of-pack and 10 sensitive questions, split into dev
 and test halves ([eval/splits.json](eval/splits.json)). They were drafted by Claude, which also wrote the search and Ask
-code, and a subject expert has not reviewed them yet. No accuracy numbers have been measured with them. To check that
+code, and a subject expert has not reviewed them yet. Only the dev half has been run, and Ask's settings were tuned on it; at those settings it answers 8 of its 30 in-pack
+questions accurately ([tuning record](eval/results/ask-tuning.md)). To check that
 every expected quote is still in the built pack:
 
 ```bash
 uv run --python 3.12 python eval/preflight.py
+```
+
+To run the dev half through the app in headless Chrome (needs the built pack, uv and Chrome; set `CHROME_PATH` if
+Chrome is not found), with an offline check:
+
+```bash
+npm run eval --prefix app
+```
+
+Add `-- --sweep` for the threshold table. Reports go to [eval/results/](eval/results/). The test half is reserved for
+the final run.
+
+To measure on a phone, build with the benchmark page and follow [docs/device-run.md](docs/device-run.md):
+
+```bash
+node app/build.mjs --bench
 ```
 
 ## What is in a pack

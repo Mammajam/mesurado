@@ -11,22 +11,22 @@ Never-cut items (plan): 4.1, 4.2, 4.4. The property suite (4.3) is the main Kiro
   - [x] 1.5 Create `splits.json` from a recorded seed, stratified by kind and subject. _R1.5_ (seed 20261127)
   - [ ] 1.6 Subject expert reviews at least 40 questions and their expected sources; record the result. _R1.6_
 
-- [ ] 2. Harness core (plan 4.2)
-  - [ ] 2.1 `run.ts`: load the real app modules in headless Chrome with Playwright; run questions through search and Ask. _R3.1, R3.2_
-  - [ ] 2.2 `score.ts`: retrieval, answer accuracy, citation resolution, refusal, sensitive-note scoring; Wilson intervals. _R2.1 to R2.5, R2.9_
-  - [ ] 2.3 `report.ts`: JSON and Markdown outputs with commit, pack hash, config versions, device and browser. _R3.1, R3.4_
-  - [ ] 2.4 Guards: fail on missing source, validator failure, tuning on the test split. _R3.6, R4.2_
-  - [ ] 2.5 Determinism test: two runs give identical accuracy numbers. _R3.5_
-  - [ ] 2.6 One command (`npm run eval`) prints the full report; time it against the 5-minute budget. _R3.1, R6.3_
+- [x] 2. Harness core (plan 4.2)
+  - [x] 2.1 `run.mjs`: load the real app modules in headless Chrome (DevTools protocol); run questions through search and Ask. _R3.1, R3.2_
+  - [x] 2.2 `score.mjs`: retrieval, answer accuracy, citation resolution, refusal, sensitive-note scoring; Wilson intervals. _R2.1 to R2.5, R2.9_
+  - [x] 2.3 `report.mjs`: JSON and Markdown outputs with commit, pack hash, config versions, device and browser. _R3.1, R3.4_
+  - [x] 2.4 Guards: fail on missing source, validator failure, tuning on the test split. _R3.6, R4.2_
+  - [x] 2.5 Determinism test: two runs give identical accuracy numbers. _R3.5_
+  - [x] 2.6 One command (`npm run eval --prefix app`) prints the full report; time it against the 5-minute budget. _R3.1, R6.3_ (about 2 s on the development computer)
 
-- [ ] 3. Threshold sweep (plan 4.2, feeds Ask spec task 5)
-  - [ ] 3.1 `sweep.ts`: dev split across thresholds, per search mode; table of answer, false-answer and over-refusal rates. _R4.1_
-  - [ ] 3.2 Write chosen thresholds into `ask.json` with the sweep run id; record the trade-off. _R4.2_
+- [x] 3. Threshold sweep (plan 4.2, feeds Ask spec task 5)
+  - [x] 3.1 `run.mjs --sweep`: dev split across thresholds, per search mode; table of answer, false-answer and over-refusal rates. _R4.1_ (keyword mode, the only mode built)
+  - [x] 3.2 Write chosen thresholds into `ask.json` with the sweep run id; record the trade-off. _R4.2_ (2026-11-27: keyword values written; see `eval/results/ask-tuning.md`)
 
-- [ ] 4. Latency and offline proof (plan 4.2, 4.4)
-  - [ ] 4.1 `/bench` page (`?bench=1`) that runs the question set and the demo flow and records timings. _R3.3, R2.6_
-  - [ ] 4.2 Offline proof: Playwright offline context with request interception; zero requests asserted. _R2.7_
-  - [ ] 4.3 Device-run script and checklist for the demo phone (airplane mode, export, screenshots). _R7.1, R7.2_
+- [~] 4. Latency and offline proof (plan 4.2, 4.4)
+  - [x] 4.1 Benchmark page (`bench.html`, `build.mjs --bench`) that runs the question set and the demo flow, records timings, and saves a file that `run.mjs --device` scores. _R3.3, R2.6_ (2026-11-28: tested in desktop Chrome on the dev half; not yet on a phone)
+  - [x] 4.2 Offline proof: the server drops and records every request after the first load; zero requests asserted. _R2.7_ (desktop)
+  - [x] 4.3 Device-run script and checklist for the demo phone (airplane mode, export, screenshots). _R7.1, R7.2_ (`docs/device-run.md`)
   - [ ] 4.4 One early dry run on the phone to find problems before the final run. _R7_
 
 - [~] 5. Property-based test suite (plan 4.3)

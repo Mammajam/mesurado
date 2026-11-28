@@ -17,13 +17,16 @@ Every step is plain code. There is no model in the loop, so there is no way to p
 - **threshold gate:** if `hits[0].relevance < config.threshold[mode]`, return a Refusal. Related articles come from the same hits whose `relevance` is at least `config.relatedFloor`, so a refusal can still show something useful when any hit is reasonably close.
 - **extract selection:** for the top 3 passages above threshold, split the passage into sentences, score each sentence
   against the question, and select the best sentence plus its neighbour if the score is close.
-  - Scoring: weighted term overlap with the query terms (rare terms weigh more); this is the default and works on its own.
+  - Scoring: weighted term overlap with the query terms (rare terms weigh more); this is the default and works on its own. Each rarity weight is raised
+    to the power `termPower` (below 1 flattens it), so that one unusual word in a student's wording cannot outweigh the rest. Search's `relevance`, which
+    the threshold uses, is not changed.
+  - A passage is skipped if the question names a year that the passage, title and headings do not mention.
   - Optional semantic boost: only in hybrid mode and only for the sentences of the top 3 passages (about 30 sentences), embed them at query time and add the cosine to the overlap score. Skip it if the first query-time embedding exceeds `config.sentenceEmbedBudgetMs`.
   - Select at most 3 extracts across the answer, at most one per passage, ordered by relevance.
 - **citation resolver (the gate):** for each extract, check that `passageId` exists in the pack and that
   `getPassage(passageId).text.includes(extract.text)` (exact match including whitespace). Drop failures. If zero remain, return the Refusal. This function is pure,
   has no dependency on search quality, and is the one place the cite-or-refuse rule is enforced.
-- **sensitive-topic note:** match whole words and listed phrases from `app/config/sensitive.json` (money, health, legal) in the question and passages. A match counts only when the article's subject tag agrees or a second listed term appears in the same passage, which avoids false triggers such as "river bank". If matched, attach the fixed professional-advice note.
+- **sensitive-topic note:** match whole words and listed phrases, also with a plural ending, from `app/config/sensitive.json` (money, health, legal) in the question and passages. A match counts only when the article's subject tag agrees or a second listed term appears in the same passage, which avoids false triggers such as "river bank". If matched, attach the fixed professional-advice note.
 - **Answerer interface:** `answer(question, hits, config) -> AnswerCard | Refusal`. `ExtractiveAnswerer` is the only
   implementation. A future `GenerativeAnswerer` would return the same type and be run through the same resolver.
 
@@ -35,7 +38,7 @@ type AnswerCard = { kind: "answer"; question: string; extracts: Extract[]; passa
                     sensitiveNote?: string; mode: "keyword" | "hybrid" };
 type Refusal   = { kind: "refusal"; question: string; related: { articleId: string; title: string }[]; reason: "below-threshold" | "no-hits" | "unresolved" };
 type AskConfig = { threshold: { keyword: number; hybrid: number }; relatedFloor: number; maxExtracts: 3; maxPassages: 3;
-                   sentenceScoreMin: number; sentenceEmbedBudgetMs: number; version: string };
+                   sentenceScoreMin: number; termPower: number; sentenceEmbedBudgetMs: number; version: string };
 ```
 `AskConfig` lives in `app/config/ask.json` with a `version`; the release records each threshold and the evaluation run that chose it. Keyword-only and hybrid relevance scores are distributed differently, so each mode has its own threshold.
 

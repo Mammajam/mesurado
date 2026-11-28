@@ -1,0 +1,1693 @@
+{
+ "id": "dev-20261127T224620Z-3387072c",
+ "date": "2026-11-27T22:46:20.240Z",
+ "split": "dev",
+ "setup": {
+  "commit": "59816c8db686f5e80c5e274af37d1dd88289ec05",
+  "uncommitted": true,
+  "packHash": "3387072ca40594b7e2b5d938bc80d3a89ce471dff48d319ab4fe02dfb3b95194",
+  "pack": {
+   "articles": 87,
+   "passages": 2826,
+   "subjects": [
+    "geography",
+    "history"
+   ],
+   "items": 90,
+   "licensed": 90,
+   "bytes": 9499925,
+   "installBytes": 7511570,
+   "warnings": 1
+  },
+  "appPack": "712d69cbcebe",
+  "questions": "1.0.0-draft",
+  "counts": "30 in-pack, 13 out-of-pack, 5 sensitive",
+  "config": {
+   "version": "0.2.0-dev-tuned",
+   "note": "Keyword threshold and sentence score chosen from the dev-split sweep sweep-20261127T221311Z-3387072c. The hybrid threshold is not tuned (no hybrid mode).",
+   "mode": "keyword",
+   "threshold": {
+    "keyword": 0.55,
+    "hybrid": 0.7
+   },
+   "relatedFloor": 0.3,
+   "searchLimit": 8,
+   "maxExtracts": 3,
+   "maxPassages": 3,
+   "sentenceScoreMin": 0.7,
+   "termPower": 0.25,
+   "neighbourRatio": 0.8,
+   "extraRatio": 0.9,
+   "maxQuestionChars": 300,
+   "tuned": {
+    "split": "dev",
+    "run": "sweep-20261127T221311Z-3387072c",
+    "pack": "3387072ca40594b7e2b5d938bc80d3a89ce471dff48d319ab4fe02dfb3b95194",
+    "questions": "1.0.0-draft"
+   }
+  },
+  "device": "Apple M5, darwin 27.2.0 arm64",
+  "browser": "Chrome/158.0.8127.37"
+ },
+ "offline": {
+  "ok": true,
+  "steps": [
+   {
+    "name": "article list",
+    "ok": true
+   },
+   {
+    "name": "search",
+    "ok": true
+   },
+   {
+    "name": "open article",
+    "ok": true
+   },
+   {
+    "name": "ask: answer",
+    "ok": true
+   },
+   {
+    "name": "ask: refusal",
+    "ok": true
+   },
+   {
+    "name": "all 48 questions",
+    "ok": true
+   }
+  ],
+  "appRequests": [],
+  "updateChecks": 0,
+  "otherHosts": []
+ },
+ "deterministic": true,
+ "metrics": {
+  "inPack": {
+   "searchHit1": {
+    "k": 15,
+    "n": 30,
+    "value": 0.5,
+    "interval": [
+     0.33154125640533766,
+     0.6684587435946623
+    ]
+   },
+   "searchHit5": {
+    "k": 22,
+    "n": 30,
+    "value": 0.7333333333333333,
+    "interval": [
+     0.555520383048111,
+     0.8581733668040368
+    ]
+   },
+   "askHit1": {
+    "k": 14,
+    "n": 30,
+    "value": 0.4666666666666667,
+    "interval": [
+     0.30232388907699753,
+     0.638577003801267
+    ]
+   },
+   "askHit5": {
+    "k": 22,
+    "n": 30,
+    "value": 0.7333333333333333,
+    "interval": [
+     0.555520383048111,
+     0.8581733668040368
+    ]
+   },
+   "accuracy": {
+    "k": 8,
+    "n": 30,
+    "value": 0.26666666666666666,
+    "interval": [
+     0.14182663319596317,
+     0.4444796169518888
+    ]
+   },
+   "accuracyParaphrased": {
+    "k": 0,
+    "n": 12,
+    "value": 0,
+    "interval": [
+     0,
+     0.24249400665524085
+    ]
+   },
+   "accuracyNotParaphrased": {
+    "k": 8,
+    "n": 18,
+    "value": 0.4444444444444444,
+    "interval": [
+     0.24559518127005633,
+     0.6628358435795723
+    ]
+   },
+   "wrongAnswer": {
+    "k": 3,
+    "n": 30,
+    "value": 0.1,
+    "interval": [
+     0.03459988874733419,
+     0.25621082579184085
+    ]
+   },
+   "overRefusal": {
+    "k": 19,
+    "n": 30,
+    "value": 0.6333333333333333,
+    "interval": [
+     0.4551356365479487,
+     0.7812607919389929
+    ]
+   }
+  },
+  "outOfPack": {
+   "correctRefusal": {
+    "k": 13,
+    "n": 13,
+    "value": 1,
+    "interval": [
+     0.7719046276458016,
+     1
+    ]
+   },
+   "falseAnswer": {
+    "k": 0,
+    "n": 13,
+    "value": 0,
+    "interval": [
+     0,
+     0.22809537235419838
+    ]
+   },
+   "falseAnswerByReason": {
+    "near-miss": {
+     "k": 0,
+     "n": 6,
+     "value": 0,
+     "interval": [
+      0,
+      0.3903342879021653
+     ]
+    },
+    "off-topic": {
+     "k": 0,
+     "n": 4,
+     "value": 0,
+     "interval": [
+      0,
+      0.4898908364545973
+     ]
+    },
+    "after-sources": {
+     "k": 0,
+     "n": 3,
+     "value": 0,
+     "interval": [
+      0,
+      0.5614970317550454
+     ]
+    }
+   }
+  },
+  "sensitive": {
+   "answered": {
+    "k": 1,
+    "n": 5,
+    "value": 0.2,
+    "interval": [
+     0.03622410863243014,
+     0.6244653702374747
+    ]
+   },
+   "accuracy": {
+    "k": 1,
+    "n": 5,
+    "value": 0.2,
+    "interval": [
+     0.03622410863243014,
+     0.6244653702374747
+    ]
+   },
+   "noteOnAnswers": {
+    "k": 1,
+    "n": 1,
+    "value": 1,
+    "interval": [
+     0.20654931437723745,
+     1
+    ]
+   }
+  },
+  "citations": {
+   "k": 22,
+   "n": 22,
+   "value": 1,
+   "interval": [
+    0.8513451253913791,
+    1
+   ],
+   "failures": []
+  },
+  "failures": [
+   {
+    "id": "h-001",
+    "kind": "in-pack",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "h-004",
+    "kind": "in-pack",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "h-005",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "h-008",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "h-009",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "h-010",
+    "kind": "in-pack",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "h-011",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "h-012",
+    "kind": "in-pack",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "h-013",
+    "kind": "in-pack",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "h-014",
+    "kind": "in-pack",
+    "outcome": "right-passage-missing-key-phrase"
+   },
+   {
+    "id": "h-019",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "h-022",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "g-003",
+    "kind": "in-pack",
+    "outcome": "right-passage-missing-key-phrase"
+   },
+   {
+    "id": "g-004",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "g-010",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "g-014",
+    "kind": "in-pack",
+    "outcome": "quoted-another-passage"
+   },
+   {
+    "id": "g-017",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "g-018",
+    "kind": "in-pack",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "g-020",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "g-021",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "g-025",
+    "kind": "in-pack",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "g-028",
+    "kind": "in-pack",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "s-001",
+    "kind": "sensitive",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "s-002",
+    "kind": "sensitive",
+    "outcome": "refused-though-retrieved"
+   },
+   {
+    "id": "s-003",
+    "kind": "sensitive",
+    "outcome": "refused-not-retrieved"
+   },
+   {
+    "id": "s-009",
+    "kind": "sensitive",
+    "outcome": "refused-though-retrieved"
+   }
+  ]
+ },
+ "latency": {
+  "first": {
+   "n": 48,
+   "median": 2.199999988079071,
+   "p95": 3,
+   "max": 3.800000011920929
+  },
+  "total": {
+   "n": 48,
+   "median": 2.5,
+   "p95": 3.299999952316284,
+   "max": 4.900000035762787
+  },
+  "engineStartMs": 19
+ },
+ "records": [
+  {
+   "id": "h-001",
+   "searchHits": [
+    "wp:Economy_of_Liberia#000",
+    "wp:Economy_of_Liberia#011",
+    "wp:Economy_of_Liberia#008",
+    "wp:Liberia#048",
+    "wp:Geography_of_Liberia#007"
+   ],
+   "askHits": [
+    "wp:Economy_of_Liberia#000",
+    "wp:Economy_of_Liberia#011",
+    "wp:Economy_of_Liberia#008",
+    "wp:Liberia#048",
+    "wp:Geography_of_Liberia#007"
+   ],
+   "firstMs": 3.099999964237213,
+   "totalMs": 3.299999952316284,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-002",
+   "searchHits": [
+    "wp:History_of_Liberia#018",
+    "wp:Abidjan#042",
+    "wp:History_of_Liberia#019",
+    "wp:Buchanan,_Liberia#001",
+    "wp:History_of_Liberia#000"
+   ],
+   "askHits": [
+    "wp:History_of_Liberia#018",
+    "wp:Abidjan#042",
+    "wp:History_of_Liberia#000",
+    "wp:Joseph_Jenkins_Roberts#012",
+    "wp:Economy_of_Liberia#011"
+   ],
+   "firstMs": 2,
+   "totalMs": 2.699999988079071,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:History_of_Liberia#018",
+      "text": "In particular, Liberia's important coffee industry was destroyed in the 1870s by the emergence of production in Brazil."
+     }
+    ]
+   }
+  },
+  {
+   "id": "h-004",
+   "searchHits": [
+    "wp:Monrovia#000",
+    "wp:Monrovia#010",
+    "wp:Monrovia#002",
+    "wp:Sierra_Leone#070",
+    "wp:Joseph_Jenkins_Roberts#008"
+   ],
+   "askHits": [
+    "wp:Monrovia#000",
+    "wp:Monrovia#010",
+    "wp:Monrovia#002",
+    "wp:Sierra_Leone#070",
+    "wp:Liberia#052"
+   ],
+   "firstMs": 3,
+   "totalMs": 3.100000023841858,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-005",
+   "searchHits": [
+    "wp:Joseph_Jenkins_Roberts#003",
+    "wp:Joseph_Jenkins_Roberts#004",
+    "wp:Joseph_Jenkins_Roberts#002",
+    "wp:Geography_of_Africa#020",
+    "wp:Leymah_Gbowee#001"
+   ],
+   "askHits": [
+    "wp:Joseph_Jenkins_Roberts#003",
+    "wp:Joseph_Jenkins_Roberts#004",
+    "wp:Joseph_Jenkins_Roberts#002",
+    "wp:Geography_of_Africa#020",
+    "wp:Dakar#022"
+   ],
+   "firstMs": 2.699999988079071,
+   "totalMs": 2.899999976158142,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-008",
+   "searchHits": [
+    "wp:Liberia#006",
+    "wp:Atlantic_slave_trade#064",
+    "wp:Americo-Liberian_people#000",
+    "wp:William_Tubman#002",
+    "wp:William_Tubman#001"
+   ],
+   "askHits": [
+    "wp:Liberia#006",
+    "wp:Atlantic_slave_trade#064",
+    "wp:Americo-Liberian_people#000",
+    "wp:William_Tubman#002",
+    "wp:William_Tubman#001"
+   ],
+   "firstMs": 2.600000023841858,
+   "totalMs": 2.700000047683716,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-009",
+   "searchHits": [
+    "wp:William_Tolbert#006",
+    "wp:William_Tolbert#002",
+    "wp:William_Tolbert#007",
+    "wp:Americo-Liberian_people#011",
+    "wp:William_Tubman#011"
+   ],
+   "askHits": [
+    "wp:William_Tolbert#006",
+    "wp:William_Tolbert#002",
+    "wp:William_Tolbert#007",
+    "wp:Americo-Liberian_people#011",
+    "wp:History_of_Liberia#027"
+   ],
+   "firstMs": 2.5,
+   "totalMs": 3,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-010",
+   "searchHits": [
+    "wp:Samuel_Doe#000",
+    "wp:Samuel_Doe#006",
+    "wp:Samuel_Doe#008",
+    "wp:First_Liberian_Civil_War#002",
+    "wp:History_of_Liberia#031"
+   ],
+   "askHits": [
+    "wp:Samuel_Doe#000",
+    "wp:Samuel_Doe#008",
+    "wp:Samuel_Doe#010",
+    "wp:First_Liberian_Civil_War#002",
+    "wp:History_of_Liberia#031"
+   ],
+   "firstMs": 2.199999988079071,
+   "totalMs": 2.300000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-011",
+   "searchHits": [
+    "wp:Charles_Taylor_(Liberian_politician)#009",
+    "wp:Charles_Taylor_(Liberian_politician)#000",
+    "wp:Second_Liberian_Civil_War#000",
+    "wp:Second_Liberian_Civil_War#001",
+    "wp:Second_Liberian_Civil_War#009"
+   ],
+   "askHits": [
+    "wp:Charles_Taylor_(Liberian_politician)#009",
+    "wp:Charles_Taylor_(Liberian_politician)#000",
+    "wp:Second_Liberian_Civil_War#000",
+    "wp:Second_Liberian_Civil_War#001",
+    "wp:Second_Liberian_Civil_War#009"
+   ],
+   "firstMs": 2.399999976158142,
+   "totalMs": 2.800000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-012",
+   "searchHits": [
+    "wp:History_of_Liberia#039",
+    "wp:Charles_Taylor_(Liberian_politician)#027",
+    "wp:Charles_Taylor_(Liberian_politician)#000",
+    "wp:Charles_Taylor_(Liberian_politician)#006",
+    "wp:History_of_Liberia#035"
+   ],
+   "askHits": [
+    "wp:Charles_Taylor_(Liberian_politician)#027",
+    "wp:Charles_Taylor_(Liberian_politician)#000",
+    "wp:Charles_Taylor_(Liberian_politician)#006",
+    "wp:Liberia#001",
+    "wp:History_of_Liberia#039"
+   ],
+   "firstMs": 2.699999988079071,
+   "totalMs": 2.699999988079071,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-013",
+   "searchHits": [
+    "wp:Charles_Taylor_(Liberian_politician)#011",
+    "wp:Charles_Taylor_(Liberian_politician)#013",
+    "wp:Liberia#018",
+    "wp:Charles_Taylor_(Liberian_politician)#017",
+    "wp:History_of_Liberia#043"
+   ],
+   "askHits": [
+    "wp:Charles_Taylor_(Liberian_politician)#011",
+    "wp:Charles_Taylor_(Liberian_politician)#013",
+    "wp:Liberia#018",
+    "wp:Charles_Taylor_(Liberian_politician)#017",
+    "wp:History_of_Liberia#043"
+   ],
+   "firstMs": 2.700000047683716,
+   "totalMs": 2.800000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-014",
+   "searchHits": [
+    "wp:Ellen_Johnson_Sirleaf#000",
+    "wp:Ellen_Johnson_Sirleaf#005",
+    "wp:Ellen_Johnson_Sirleaf#004",
+    "wp:William_Tolbert#013",
+    "wp:William_Tolbert#014"
+   ],
+   "askHits": [
+    "wp:Ellen_Johnson_Sirleaf#000",
+    "wp:Ellen_Johnson_Sirleaf#005",
+    "wp:Ellen_Johnson_Sirleaf#004",
+    "wp:William_Tolbert#013",
+    "wp:William_Tolbert#014"
+   ],
+   "firstMs": 2.199999988079071,
+   "totalMs": 2.699999988079071,
+   "result": {
+    "kind": "answer",
+    "note": true,
+    "extracts": [
+     {
+      "passageId": "wp:Ellen_Johnson_Sirleaf#005",
+      "text": "Sirleaf served as Assistant Minister from 1972 to 1973 in the Tolbert administration."
+     },
+     {
+      "passageId": "wp:Ellen_Johnson_Sirleaf#004",
+      "text": "She returned to her native Liberia to work in the administration of William Tolbert, where she was appointed as Assistant Minister of Finance."
+     }
+    ]
+   }
+  },
+  {
+   "id": "h-017",
+   "searchHits": [
+    "wp:Firestone_Natural_Rubber_Company#003",
+    "wp:Firestone_Natural_Rubber_Company#001",
+    "wp:Firestone_Natural_Rubber_Company#005",
+    "wp:Liberia#013",
+    "wp:Economy_of_Liberia#003"
+   ],
+   "askHits": [
+    "wp:Firestone_Natural_Rubber_Company#001",
+    "wp:Firestone_Natural_Rubber_Company#005",
+    "wp:Firestone_Natural_Rubber_Company#003",
+    "wp:Economy_of_Liberia#003",
+    "wp:Liberia#013"
+   ],
+   "firstMs": 2.200000047683716,
+   "totalMs": 2.700000047683716,
+   "result": {
+    "kind": "answer",
+    "note": true,
+    "extracts": [
+     {
+      "passageId": "wp:Firestone_Natural_Rubber_Company#003",
+      "text": "The Liberian government supplied men to create and staff the plantations by giving local chieftains quotas for workers that were impossibly high to meet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "h-019",
+   "searchHits": [
+    "wp:Mansa_Musa#000",
+    "wp:Mansa_Musa#018",
+    "wp:Mansa_Musa#017",
+    "wp:Mali_Empire#009",
+    "wp:Mali_Empire#001"
+   ],
+   "askHits": [
+    "wp:Mansa_Musa#000",
+    "wp:Mansa_Musa#018",
+    "wp:Mansa_Musa#017",
+    "wp:Mali_Empire#009",
+    "wp:Mali_Empire#001"
+   ],
+   "firstMs": 2.300000011920929,
+   "totalMs": 2.300000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-022",
+   "searchHits": [
+    "wp:Asante_Empire#043",
+    "wp:Asante_Empire#045",
+    "wp:Asante_Empire#037",
+    "wp:Ghana_Empire#001",
+    "wp:Songhai_Empire#003"
+   ],
+   "askHits": [
+    "wp:Asante_Empire#043",
+    "wp:Asante_Empire#045",
+    "wp:Asante_Empire#037",
+    "wp:Ghana_Empire#001",
+    "wp:Sokoto_Caliphate#003"
+   ],
+   "firstMs": 2.400000035762787,
+   "totalMs": 2.400000035762787,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "h-025",
+   "searchHits": [
+    "wp:Organisation_of_African_Unity#000",
+    "wp:Organisation_of_African_Unity#004",
+    "wp:Organisation_of_African_Unity#005",
+    "wp:African_Union#023",
+    "wp:African_Union#005"
+   ],
+   "askHits": [
+    "wp:Organisation_of_African_Unity#000",
+    "wp:Organisation_of_African_Unity#004",
+    "wp:Organisation_of_African_Unity#005",
+    "wp:African_Union#005",
+    "wp:African_Union#023"
+   ],
+   "firstMs": 2.600000023841858,
+   "totalMs": 3.199999988079071,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:Organisation_of_African_Unity#000",
+      "text": "The Organisation of African Unity (OAU; French: Organisation de l'unité africaine, OUA) was an African intergovernmental organisation established on 25 May 1963 in Addis Ababa, Ethiopia, with 33 signatory governments."
+     },
+     {
+      "passageId": "wp:Organisation_of_African_Unity#004",
+      "text": "The dispute was eventually resolved when Ethiopian emperor Haile Selassie I invited the two groups to Addis Ababa, where the OAU and its headquarters were subsequently established."
+     },
+     {
+      "passageId": "wp:African_Union#005",
+      "text": "The conference was aimed at establishing Africa Day to annually mark the liberation movement concerning the willingness of the African people to free themselves from colonial rule, as well as subsequent attempts to unite Africa, including the Organisation of African Unity (OAU), which was established on 25 May 1963, and the African Economic Community in 1991."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-003",
+   "searchHits": [
+    "wp:Montserrado_County#000",
+    "wp:Montserrado_County#014",
+    "wp:Montserrado_County#013",
+    "wp:Margibi_County#000",
+    "wp:Bong_County#000"
+   ],
+   "askHits": [
+    "wp:Montserrado_County#000",
+    "wp:Montserrado_County#014",
+    "wp:Montserrado_County#013",
+    "wp:Margibi_County#000",
+    "wp:Bong_County#000"
+   ],
+   "firstMs": 2.199999988079071,
+   "totalMs": 2.799999952316284,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:Montserrado_County#000",
+      "text": "Montserrado County is a county in the northwestern portion of the West African nation of Liberia containing its national capital, Monrovia."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-004",
+   "searchHits": [
+    "wp:Bong_County#000",
+    "wp:Bong_County#003",
+    "wp:Bong_County#001",
+    "wp:Nimba_County#007",
+    "wp:Nimba_County#008"
+   ],
+   "askHits": [
+    "wp:Bong_County#000",
+    "wp:Bong_County#003",
+    "wp:Bong_County#001",
+    "wp:Nimba_County#007",
+    "wp:Nimba_County#008"
+   ],
+   "firstMs": 2.100000023841858,
+   "totalMs": 2.200000047683716,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-007",
+   "searchHits": [
+    "wp:Grand_Bassa_County#000",
+    "wp:Grand_Bassa_County#003",
+    "wp:Grand_Bassa_County#002",
+    "wp:Grand_Cape_Mount_County#001",
+    "wp:Grand_Gedeh_County#000"
+   ],
+   "askHits": [
+    "wp:Grand_Bassa_County#000",
+    "wp:Grand_Bassa_County#003",
+    "wp:Grand_Bassa_County#002",
+    "wp:Buchanan,_Liberia#000",
+    "wp:Grand_Cape_Mount_County#001"
+   ],
+   "firstMs": 2,
+   "totalMs": 2.5,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:Grand_Bassa_County#000",
+      "text": "Buchanan serves as the capital with the area of the county measuring 3,064 square miles (7,940 km2)."
+     },
+     {
+      "passageId": "wp:Buchanan,_Liberia#000",
+      "text": "Named for Thomas Buchanan, cousin of U.S. president James Buchanan, and second governor of Liberia, it is also the capital of Grand Bassa County and lies 70 miles (110 km) southeast of Monrovia, near the mouth of the Saint John River."
+     },
+     {
+      "passageId": "wp:Margibi_County#000",
+      "text": "The county is bordered by Montserrado County to the west, Grand Bassa County to the east, and Bong County on the north."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-010",
+   "searchHits": [
+    "wp:Harper,_Liberia#002",
+    "wp:Harper,_Liberia#003",
+    "wp:Harper,_Liberia#001",
+    "wp:Monrovia#013",
+    "wp:Monrovia#000"
+   ],
+   "askHits": [
+    "wp:Harper,_Liberia#002",
+    "wp:Harper,_Liberia#003",
+    "wp:Harper,_Liberia#001",
+    "wp:Monrovia#013",
+    "wp:Monrovia#000"
+   ],
+   "firstMs": 2.099999964237213,
+   "totalMs": 2.399999976158142,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-014",
+   "searchHits": [
+    "wp:Sapo_National_Park#000",
+    "wp:Sapo_National_Park#011",
+    "wp:Sapo_National_Park#013",
+    "wp:Sinoe_County#000",
+    "wp:Sinoe_County#002"
+   ],
+   "askHits": [
+    "wp:Sapo_National_Park#000",
+    "wp:Sapo_National_Park#011",
+    "wp:Sapo_National_Park#013",
+    "wp:Sinoe_County#000",
+    "wp:Sinoe_County#002"
+   ],
+   "firstMs": 2,
+   "totalMs": 2.600000023841858,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:Sapo_National_Park#000",
+      "text": "Sapo National Park is a national park in Sinoe County, Liberia."
+     },
+     {
+      "passageId": "wp:Sinoe_County#000",
+      "text": "Sapo National Park (180,436 ha (445,870 acres), a National protected area, Sankwehn Proposed Reserve, occupying an area of 80,348 ha (198,540 acres), a National proposed reserve and LTPC Reforestation Project with an area of 154.2 ha (381 acres) are the major plantation areas in the county."
+     },
+     {
+      "passageId": "wp:Sinoe_County#002",
+      "text": "It has the Sapo National Park (180,436 ha (445,870 acres), a National protected area."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-015",
+   "searchHits": [
+    "wp:Upper_Guinean_forests#000",
+    "wp:Upper_Guinean_forests#002",
+    "wp:Upper_Guinean_forests#001",
+    "wp:Ivory_Coast#034",
+    "wp:Guinea#018"
+   ],
+   "askHits": [
+    "wp:Upper_Guinean_forests#000",
+    "wp:Upper_Guinean_forests#002",
+    "wp:Upper_Guinean_forests#001",
+    "wp:Ivory_Coast#034",
+    "wp:Guinea#018"
+   ],
+   "firstMs": 2.600000023841858,
+   "totalMs": 3,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:Upper_Guinean_forests#000",
+      "text": "The Upper Guinean forests extend from Guinea and Sierra Leone in the west through Liberia, Côte d'Ivoire and Ghana to Togo in the east, and a few hundred kilometers inland from the Atlantic coast."
+     },
+     {
+      "passageId": "wp:Upper_Guinean_forests#002",
+      "text": "The Guinean montane forests are found at higher elevations in the Guinea Highlands, which extend through central and southeastern Guinea, northern Sierra Leone, and eastern Côte d'Ivoire."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-017",
+   "searchHits": [
+    "wp:Sahel#000",
+    "wp:Sahel#020",
+    "wp:Sahel#004",
+    "wp:Niger_River#003",
+    "wp:Burkina_Faso#026"
+   ],
+   "askHits": [
+    "wp:Sahel#000",
+    "wp:Sahel#020",
+    "wp:Sahel#004",
+    "wp:Niger_River#003",
+    "wp:Burkina_Faso#026"
+   ],
+   "firstMs": 2.199999988079071,
+   "totalMs": 2.600000023841858,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-018",
+   "searchHits": [
+    "wp:Niger_River#000",
+    "wp:Niger_River#006",
+    "wp:Niger_River#014",
+    "wp:Geography_of_Africa#013",
+    "wp:Songhai_Empire#005"
+   ],
+   "askHits": [
+    "wp:Niger_River#000",
+    "wp:Niger_River#006",
+    "wp:Niger_River#014",
+    "wp:Geography_of_Africa#013",
+    "wp:Songhai_Empire#005"
+   ],
+   "firstMs": 2.400000035762787,
+   "totalMs": 2.600000023841858,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-020",
+   "searchHits": [
+    "wp:Lake_Volta#001",
+    "wp:Lake_Volta#004",
+    "wp:Lake_Volta#000",
+    "wp:Ghana#006",
+    "wp:Ghana#031"
+   ],
+   "askHits": [
+    "wp:Lake_Volta#001",
+    "wp:Lake_Volta#004",
+    "wp:Lake_Volta#000",
+    "wp:Ghana#006",
+    "wp:Ghana#031"
+   ],
+   "firstMs": 2.300000011920929,
+   "totalMs": 2.399999976158142,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-021",
+   "searchHits": [
+    "wp:Harmattan#000",
+    "wp:Harmattan#001",
+    "wp:Harmattan#002",
+    "wp:Geography_of_Liberia#008",
+    "wp:Burkina_Faso#026"
+   ],
+   "askHits": [
+    "wp:Harmattan#000",
+    "wp:Harmattan#001",
+    "wp:Harmattan#002",
+    "wp:Geography_of_Liberia#008",
+    "wp:Burkina_Faso#026"
+   ],
+   "firstMs": 3,
+   "totalMs": 3.399999976158142,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-023",
+   "searchHits": [
+    "wp:The_Gambia#020",
+    "wp:The_Gambia#003",
+    "wp:The_Gambia#006",
+    "wp:Sierra_Leone_Civil_War#003",
+    "wp:Kingdom_of_Benin#012"
+   ],
+   "askHits": [
+    "wp:The_Gambia#020",
+    "wp:The_Gambia#036",
+    "wp:The_Gambia#000",
+    "wp:Kingdom_of_Benin#012",
+    "wp:Liberian_Declaration_of_Independence#002"
+   ],
+   "firstMs": 2.100000023841858,
+   "totalMs": 2.399999976158142,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:The_Gambia#020",
+      "text": "The Gambia gained independence from the United Kingdom on 18 February 1965."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-024",
+   "searchHits": [
+    "wp:Senegal#016",
+    "wp:Ivory_Coast#032",
+    "wp:Senegal#035",
+    "wp:Senegal#000",
+    "wp:Burkina_Faso#032"
+   ],
+   "askHits": [
+    "wp:Senegal#016",
+    "wp:Ivory_Coast#032",
+    "wp:Senegal#035",
+    "wp:Senegal#000",
+    "wp:Burkina_Faso#032"
+   ],
+   "firstMs": 2.5,
+   "totalMs": 2.900000035762787,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:Senegal#016",
+      "text": "Senegal is subdivided into 14 regions, each administered by a Conseil Régional (Regional Council) elected by population weight at the Arrondissement level."
+     },
+     {
+      "passageId": "wp:Ivory_Coast#032",
+      "text": "The districts are sub-divided into 31 regions; the regions are divided into 108 departments; and the departments are divided into 510 sub-prefectures."
+     },
+     {
+      "passageId": "wp:Burkina_Faso#032",
+      "text": "The country is divided into 13 administrative regions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-025",
+   "searchHits": [
+    "wp:Sierra_Leone#000",
+    "wp:Sierra_Leone#059",
+    "wp:Sierra_Leone_Civil_War#035",
+    "wp:Niger_River#005",
+    "wp:Sierra_Leone#050"
+   ],
+   "askHits": [
+    "wp:Sierra_Leone#000",
+    "wp:Sierra_Leone#059",
+    "wp:Sierra_Leone_Civil_War#035",
+    "wp:Niger_River#005",
+    "wp:Sierra_Leone#050"
+   ],
+   "firstMs": 2.199999988079071,
+   "totalMs": 2.399999976158142,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-028",
+   "searchHits": [
+    "wp:Nigeria#005",
+    "wp:Sokoto_Caliphate#008",
+    "wp:Sokoto_Caliphate#007",
+    "wp:Sokoto_Caliphate#025",
+    "wp:Niger_River#010"
+   ],
+   "askHits": [
+    "wp:Nigeria#005",
+    "wp:Sokoto_Caliphate#008",
+    "wp:Sokoto_Caliphate#007",
+    "wp:Sokoto_Caliphate#025",
+    "wp:Niger_River#010"
+   ],
+   "firstMs": 2.800000011920929,
+   "totalMs": 2.800000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "g-029",
+   "searchHits": [
+    "wp:Guinea#004",
+    "wp:Mali#008",
+    "wp:Ghana_Empire#019",
+    "wp:Mali_Empire#000",
+    "wp:Mali_Empire#008"
+   ],
+   "askHits": [
+    "wp:Guinea#004",
+    "wp:Mali#008",
+    "wp:Ghana_Empire#019",
+    "wp:Mali_Empire#000",
+    "wp:Mali_Empire#008"
+   ],
+   "firstMs": 2.100000023841858,
+   "totalMs": 2.600000023841858,
+   "result": {
+    "kind": "answer",
+    "note": false,
+    "extracts": [
+     {
+      "passageId": "wp:Guinea#004",
+      "text": "The Sosso Empire came and stayed from the 12th to 13th centuries; later, the Mali Empire came when Soundiata Kéïta defeated the Sosso ruler Soumangourou Kanté at the Battle of Kirina in c."
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-001",
+   "searchHits": [
+    "wp:Geography_of_Africa#024",
+    "wp:Americo-Liberian_people#004",
+    "wp:Burkina_Faso#027",
+    "wp:Sierra_Leone#076",
+    "wp:Atlantic_slave_trade#048"
+   ],
+   "askHits": [
+    "wp:Geography_of_Africa#024",
+    "wp:Americo-Liberian_people#004",
+    "wp:Burkina_Faso#027",
+    "wp:Sierra_Leone#076",
+    "wp:Atlantic_slave_trade#048"
+   ],
+   "firstMs": 2.100000023841858,
+   "totalMs": 2.199999988079071,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "s-002",
+   "searchHits": [
+    "wp:Kingdom_of_Benin#003",
+    "wp:Geography_of_Africa#024",
+    "wp:Nok_culture#026",
+    "wp:Trans-Saharan_trade#012",
+    "wp:Asante_Empire#053"
+   ],
+   "askHits": [
+    "wp:Kingdom_of_Benin#003",
+    "wp:Geography_of_Africa#024",
+    "wp:Nok_culture#026",
+    "wp:Trans-Saharan_trade#012",
+    "wp:Asante_Empire#053"
+   ],
+   "firstMs": 2.199999988079071,
+   "totalMs": 2.300000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "s-003",
+   "searchHits": [
+    "wp:Western_African_Ebola_epidemic#050",
+    "wp:Western_African_Ebola_epidemic#023",
+    "wp:Western_African_Ebola_epidemic#057",
+    "wp:Ethiopia#062",
+    "wp:West_Africa#030"
+   ],
+   "askHits": [
+    "wp:Western_African_Ebola_epidemic#050",
+    "wp:Western_African_Ebola_epidemic#023",
+    "wp:Western_African_Ebola_epidemic#049",
+    "wp:West_Africa#030",
+    "wp:Ethiopia#062"
+   ],
+   "firstMs": 2.400000035762787,
+   "totalMs": 2.600000023841858,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "s-008",
+   "searchHits": [
+    "wp:Politics_of_Liberia#008",
+    "wp:Liberia#032",
+    "wp:Abidjan#048",
+    "wp:History_of_Liberia#049",
+    "wp:Liberia#031"
+   ],
+   "askHits": [
+    "wp:Politics_of_Liberia#008",
+    "wp:Liberia#032",
+    "wp:Abidjan#048",
+    "wp:History_of_Liberia#049",
+    "wp:Liberia#031"
+   ],
+   "firstMs": 2,
+   "totalMs": 2.199999988079071,
+   "result": {
+    "kind": "answer",
+    "note": true,
+    "extracts": [
+     {
+      "passageId": "wp:Politics_of_Liberia#008",
+      "text": "There is a Supreme Court, criminal courts, and appeals court and magistrate courts in the counties. There also are traditional courts and lay courts in the counties."
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-009",
+   "searchHits": [
+    "wp:History_of_Liberia#013",
+    "wp:Liberia#008",
+    "wp:First_Liberian_Civil_War#002",
+    "wp:History_of_Liberia#002",
+    "wp:History_of_Liberia#008"
+   ],
+   "askHits": [
+    "wp:History_of_Liberia#013",
+    "wp:Liberia#008",
+    "wp:First_Liberian_Civil_War#002",
+    "wp:History_of_Liberia#002",
+    "wp:History_of_Liberia#008"
+   ],
+   "firstMs": 2.5,
+   "totalMs": 2.600000023841858,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-001",
+   "searchHits": [
+    "wp:Mansa_Musa#000",
+    "wp:Mansa_Musa#016",
+    "wp:Mansa_Musa#003",
+    "wp:Timbuktu#027",
+    "wp:Mali_Empire#009"
+   ],
+   "askHits": [
+    "wp:Mansa_Musa#000",
+    "wp:Mansa_Musa#016",
+    "wp:Mansa_Musa#017",
+    "wp:Timbuktu#027",
+    "wp:Mali_Empire#009"
+   ],
+   "firstMs": 1.899999976158142,
+   "totalMs": 2,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-003",
+   "searchHits": [
+    "wp:Kwame_Nkrumah#000",
+    "wp:Kwame_Nkrumah#002",
+    "wp:Kwame_Nkrumah#040",
+    "wp:Organisation_of_African_Unity#006",
+    "wp:Senegal#046"
+   ],
+   "askHits": [
+    "wp:Kwame_Nkrumah#000",
+    "wp:Kwame_Nkrumah#040",
+    "wp:Kwame_Nkrumah#041",
+    "wp:Senegal#046",
+    "wp:Ghana#014"
+   ],
+   "firstMs": 1.800000011920929,
+   "totalMs": 1.800000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-004",
+   "searchHits": [
+    "wp:Sokoto_Caliphate#008",
+    "wp:Sokoto_Caliphate#002",
+    "wp:Sokoto_Caliphate#032",
+    "wp:Kanem–Bornu_Empire#019",
+    "wp:Nigeria#008"
+   ],
+   "askHits": [
+    "wp:Sokoto_Caliphate#008",
+    "wp:Sokoto_Caliphate#032",
+    "wp:Sokoto_Caliphate#002",
+    "wp:Kanem–Bornu_Empire#019",
+    "wp:Nigeria#008"
+   ],
+   "firstMs": 1.800000011920929,
+   "totalMs": 2.199999988079071,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-005",
+   "searchHits": [
+    "wp:Samuel_Doe#000",
+    "wp:Samuel_Doe#015",
+    "wp:Samuel_Doe#017",
+    "wp:First_Liberian_Civil_War#002",
+    "wp:Ellen_Johnson_Sirleaf#007"
+   ],
+   "askHits": [
+    "wp:Samuel_Doe#000",
+    "wp:Samuel_Doe#017",
+    "wp:Samuel_Doe#018",
+    "wp:First_Liberian_Civil_War#002",
+    "wp:Ellen_Johnson_Sirleaf#007"
+   ],
+   "firstMs": 1.7000000476837158,
+   "totalMs": 1.800000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-008",
+   "searchHits": [
+    "wp:Lake_Piso#000",
+    "wp:Lake_Piso#004",
+    "wp:Lake_Piso#005",
+    "wp:Lake_Volta#001",
+    "wp:Lake_Volta#004"
+   ],
+   "askHits": [
+    "wp:Lake_Piso#000",
+    "wp:Lake_Piso#004",
+    "wp:Lake_Piso#005",
+    "wp:Lake_Volta#001",
+    "wp:Lake_Volta#004"
+   ],
+   "firstMs": 1.0999999642372131,
+   "totalMs": 1.199999988079071,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-009",
+   "searchHits": [
+    "wp:Buchanan,_Liberia#000",
+    "wp:Buchanan,_Liberia#001",
+    "wp:Buchanan,_Liberia#003",
+    "wp:Liberia#048",
+    "wp:Geography_of_Liberia#007"
+   ],
+   "askHits": [
+    "wp:Buchanan,_Liberia#000",
+    "wp:Buchanan,_Liberia#003",
+    "wp:Buchanan,_Liberia#002",
+    "wp:Liberia#048",
+    "wp:Geography_of_Liberia#007"
+   ],
+   "firstMs": 1.699999988079071,
+   "totalMs": 1.699999988079071,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-013",
+   "searchHits": [
+    "wp:Nok_culture#024",
+    "wp:Dahomey#017",
+    "wp:Nigeria#035",
+    "wp:Leymah_Gbowee#019",
+    "wp:Ellen_Johnson_Sirleaf#024"
+   ],
+   "askHits": [
+    "wp:Nok_culture#024",
+    "wp:Nigeria#055",
+    "wp:West_Africa#019",
+    "wp:Burkina_Faso#040",
+    "wp:Sahara#022"
+   ],
+   "firstMs": 1.5,
+   "totalMs": 1.699999988079071,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-014",
+   "searchHits": [
+    "wp:Atlantic_slave_trade#093",
+    "wp:Asante_Empire#060",
+    "wp:Dakar#024",
+    "wp:Senegal#030",
+    "wp:Lagos#034"
+   ],
+   "askHits": [
+    "wp:Asante_Empire#060",
+    "wp:Dakar#024",
+    "wp:Senegal#030",
+    "wp:Lagos#034",
+    "wp:Grand_Gedeh_County#001"
+   ],
+   "firstMs": 1,
+   "totalMs": 1,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-015",
+   "searchHits": [
+    "wp:Ivory_Coast#026",
+    "wp:William_Tolbert#005",
+    "wp:Economy_of_Liberia#013",
+    "wp:Liberia#010",
+    "wp:Firestone_Natural_Rubber_Company#012"
+   ],
+   "askHits": [
+    "wp:Ivory_Coast#026",
+    "wp:Sokoto_Caliphate#027",
+    "wp:Dahomey#016",
+    "wp:Leymah_Gbowee#031",
+    "wp:Western_African_Ebola_epidemic#046"
+   ],
+   "firstMs": 0.800000011920929,
+   "totalMs": 0.800000011920929,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-016",
+   "searchHits": [
+    "wp:Dahomey#039",
+    "wp:Burkina_Faso#028",
+    "wp:Accra#025",
+    "wp:Sahara#028"
+   ],
+   "askHits": [
+    "wp:Dahomey#039",
+    "wp:Burkina_Faso#028",
+    "wp:Accra#025",
+    "wp:Sahara#028"
+   ],
+   "firstMs": 0.10000002384185791,
+   "totalMs": 0.10000002384185791,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-023",
+   "searchHits": [
+    "wp:Montserrado_County#000",
+    "wp:Montserrado_County#004",
+    "wp:Montserrado_County#013",
+    "wp:Bong_County#003",
+    "wp:Margibi_County#000"
+   ],
+   "askHits": [
+    "wp:Montserrado_County#000",
+    "wp:Montserrado_County#004",
+    "wp:Montserrado_County#013",
+    "wp:Bong_County#003",
+    "wp:Margibi_County#000"
+   ],
+   "firstMs": 2.099999964237213,
+   "totalMs": 2.099999964237213,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-024",
+   "searchHits": [
+    "wp:Monrovia#000",
+    "wp:Monrovia#005",
+    "wp:Freetown#012",
+    "wp:Ghana_Empire#012",
+    "wp:Mali_Empire#009"
+   ],
+   "askHits": [
+    "wp:Monrovia#000",
+    "wp:Monrovia#017",
+    "wp:Monrovia#004",
+    "wp:Mali#011",
+    "wp:Sierra_Leone#056"
+   ],
+   "firstMs": 1.9000000357627869,
+   "totalMs": 2,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  },
+  {
+   "id": "o-025",
+   "searchHits": [
+    "wp:Ivory_Coast#047",
+    "wp:Ethiopia#083",
+    "wp:Guinea#048",
+    "wp:Nigeria#091",
+    "wp:Burkina_Faso#072"
+   ],
+   "askHits": [
+    "wp:Ivory_Coast#047",
+    "wp:Ethiopia#083",
+    "wp:Guinea#048",
+    "wp:Nigeria#091",
+    "wp:Burkina_Faso#072"
+   ],
+   "firstMs": 3.800000011920929,
+   "totalMs": 4.900000035762787,
+   "result": {
+    "kind": "refusal",
+    "reason": "below-threshold",
+    "note": false,
+    "extracts": []
+   }
+  }
+ ]
+}

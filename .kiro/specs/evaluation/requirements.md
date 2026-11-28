@@ -66,7 +66,7 @@ Glossary
 
 ### R7. Final run on the demo device
 1. THE final run SHALL use the frozen build (the feature-freeze tag) and the final pack, on the demo Android phone, with the network disabled.
-2. THE final run SHALL include the demo flow check (search, map, timeline, quiz, ask, refusal) with a pass or fail for each step, and a screenshot or short clip of airplane mode being on.
+2. THE final run SHALL include the demo flow check (search, article, ask, refusal; map, timeline and quiz were cut on 2026-11-27) with a pass or fail for each step, and a screenshot or short clip of airplane mode being on.
 3. THE results file SHALL be committed whatever the numbers are, and SHALL be the source of every number quoted in the write-up, video and Devpost text.
 
 ## Out of scope

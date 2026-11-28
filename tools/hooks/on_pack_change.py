@@ -6,8 +6,8 @@ Spec: evaluation R6.1. Run by `.kiro/hooks/on-pack-change.json` (and by hand):
 
 It computes a fingerprint (pack content hash plus a hash of app/config/ask.json when present) and compares it with the
 one stored in eval/results/latest.md. If it is unchanged the script exits at once, so it is safe to run after every agent
-turn. Otherwise it runs the validator, runs the desktop evaluation (eval/run.py, when that exists), and rewrites
-eval/results/latest.md. Exit code 1 if the validator reports errors or the evaluation fails.
+turn. Otherwise it runs the validator, runs the desktop evaluation (eval/harness/run.mjs on the dev split; it needs Node and
+Chrome), and rewrites eval/results/latest.md. Exit code 1 if the validator reports errors or the evaluation fails.
 """
 
 from __future__ import annotations
@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_PACK = ROOT / "pipeline" / "out" / "dev"
 ASK_CONFIG = ROOT / "app" / "config" / "ask.json"
 LATEST = ROOT / "eval" / "results" / "latest.md"
-EVAL_SCRIPT = ROOT / "eval" / "run.py"
+EVAL_SCRIPT = ROOT / "eval" / "harness" / "run.mjs"
 EVAL_TIMEOUT_SECONDS = 300  # evaluation R6.3: the desktop evaluation finishes in under 5 minutes
 _MARK = re.compile(r"<!-- fingerprint: ([0-9a-f]{64}) -->")
 
@@ -51,13 +51,15 @@ def stored_fingerprint(latest: Path = LATEST) -> str | None:
 def run_evaluation(pack: Path, script: Path = EVAL_SCRIPT, timeout: int = EVAL_TIMEOUT_SECONDS) -> tuple[str, bool]:
     """Run the desktop evaluation if it exists. Returns (markdown section, ok)."""
     if not script.is_file():
-        return "Desktop evaluation: not run (eval/run.py does not exist yet; see the evaluation spec, tasks 1 to 3).", True
+        return f"Desktop evaluation: not run ({script.name} was not found).", True
+    # The harness runs the dev split only; the hook never touches the test split and writes no dated report files.
+    command = ["node", str(script), "--no-write"] if script.suffix == ".mjs" else [sys.executable, str(script)]
     t0 = time.monotonic()
     try:
-        proc = subprocess.run([sys.executable, str(script), "--pack", str(pack)], capture_output=True, text=True, timeout=timeout, cwd=ROOT)
+        proc = subprocess.run([*command, "--pack", str(pack)], capture_output=True, text=True, timeout=timeout, cwd=ROOT)
     except subprocess.TimeoutExpired:
         return f"Desktop evaluation: TIMED OUT after {timeout} s (the budget is {EVAL_TIMEOUT_SECONDS} s).", False
-    body = (proc.stdout or "").strip()[-4000:]
+    body = (proc.stdout or "").strip()[-12000:]
     status = "passed" if proc.returncode == 0 else f"FAILED (exit {proc.returncode})"
     err = f"\n\nstderr:\n```\n{proc.stderr.strip()[-1500:]}\n```" if proc.returncode and proc.stderr.strip() else ""
     return f"Desktop evaluation: {status} in {time.monotonic() - t0:.0f} s\n\n```\n{body}\n```{err}", proc.returncode == 0

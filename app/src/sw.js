@@ -6,6 +6,28 @@ const VERSION = "__SHELL_VERSION__"; // filled in by app/build.mjs
 const FILES = ["__SHELL_FILES__"];
 const SHELL = `mesurado-shell-${VERSION}`;
 
+// Every request this worker did not answer from the cache, so the device benchmark can show that the app asked
+// the network for nothing (spec: evaluation R2.7, R7.1). The browser may restart an idle worker and so empty the
+// log; STARTED changes when it does.
+const STARTED = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+const LOG_LIMIT = 200;
+let sent = [];
+let dropped = 0;
+
+function note({ url, method }) {
+  if (sent.length < LOG_LIMIT) sent.push({ url, method });
+  else dropped += 1;
+}
+
+self.addEventListener("message", (event) => {
+  if (event.data?.type !== "network-log") return;
+  if (event.data.reset) {
+    sent = [];
+    dropped = 0;
+  }
+  event.ports[0]?.postMessage({ started: STARTED, version: VERSION, requests: sent, dropped });
+});
+
 self.addEventListener("install", (event) => {
   // "reload" skips the HTTP cache, so a new version never stores old files. A new worker waits until the old
   // one has no open pages, so one page never mixes two versions.
@@ -33,7 +55,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
-  if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
+  if (event.request.method !== "GET" || url.origin !== self.location.origin) return note(event.request);
   event.respondWith(
     (async () => {
       const shell = await caches.open(SHELL);
@@ -41,7 +63,9 @@ self.addEventListener("fetch", (event) => {
         (await shell.match(event.request, { ignoreSearch: true })) ??
         (url.pathname.includes("/pack/") ? await caches.match(event.request) : undefined) ??
         (event.request.mode === "navigate" ? await shell.match("./") : undefined);
-      return hit ?? fetch(event.request);
+      if (hit) return hit;
+      note(event.request);
+      return fetch(event.request);
     })(),
   );
 });
