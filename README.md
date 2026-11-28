@@ -74,6 +74,18 @@ npm ci --prefix app
 npm test --prefix app
 ```
 
+## Publish
+
+The app is a static site. To put it on GitHub Pages, build and check what would be published (nothing is sent):
+
+```bash
+node app/publish.mjs
+```
+
+Add `--push` to publish: the built files are added as a commit on the `gh-pages` branch, which GitHub Pages serves
+(repository Settings, Pages). It refuses to publish code that is not committed and pushed to `main`. Add `--bench` to
+include the [phone benchmark page](docs/device-run.md). The pack is built on your computer because it is not in git.
+
 ## How Ask decides
 
 Ask uses no generative model. It searches the pack, refuses if the best passage matches too little of the question, and

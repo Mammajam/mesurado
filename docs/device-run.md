@@ -18,7 +18,8 @@ Do not rebuild the content pack between this step and scoring: the file is score
 The phone must load the app over HTTPS, or from `localhost`. A plain `http://192.168...` address will not save the app
 for offline use. Use one of:
 
-- **A public HTTPS address** (once the app is deployed): upload `app/dist/` and open it in Chrome on the phone.
+- **A public HTTPS address:** `node app/publish.mjs --bench --push` (see the README), then open the address it prints in
+  Chrome on the phone. Publish again without `--bench` afterwards if the public app should not carry the page.
 - **A USB cable:** turn on USB debugging on the phone, then run `node app/serve.mjs` on the computer. In Chrome on the
   computer open `chrome://inspect/#devices`, choose **Port forwarding**, map port `4173` to `localhost:4173`, and open
   `http://localhost:4173` on the phone.
