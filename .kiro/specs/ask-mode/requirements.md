@@ -61,5 +61,12 @@ Glossary
 1. THE Answerer SHALL be an interface with the extractive implementation as the only one in the MVP, so that a generative answerer can be added later without changing the citation check.
 2. ANY future generative answerer SHALL pass through the same R3 resolution check before display.
 
+### R8. Read aloud
+**User story:** As a student, I want the app to read the reply to me so that I can listen while or instead of reading.
+1. THE answer card and the refusal SHALL offer a button that reads the reply aloud and a way to stop it. Reading SHALL start only when the student asks.
+2. THE app SHALL speak only words shown on the card plus fixed interface text, and SHALL name the source article after each extract.
+3. THE app SHALL use only voices that the browser reports as running on the device, so that no text leaves it. IF there is no such English voice, THEN THE app SHALL say so and offer no button.
+4. THE reading SHALL stop when the student asks another question or leaves the screen.
+
 ## Out of scope
-Generated or paraphrased answers, follow-up conversation memory, voice, questions in languages other than English, personalised tutoring.
+Generated or paraphrased answers, follow-up conversation memory, voice input, questions in languages other than English, personalised tutoring.

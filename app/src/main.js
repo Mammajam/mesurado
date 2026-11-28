@@ -5,6 +5,7 @@ import { el } from "./dom.js";
 import { savePack } from "./offline.js";
 import { openPack, passageRange } from "./pack.js";
 import { searchScreen } from "./search-screen.js";
+import { stopReading } from "./speech.js";
 
 const main = document.getElementById("main");
 const status = document.getElementById("status");
@@ -124,6 +125,7 @@ function missingScreen() {
 async function render({ moveFocus = false } = {}) {
   if (!pack) return;
   const id = ++renderId;
+  stopReading();
   const route = parseRoute(location.hash);
   for (const a of document.querySelectorAll("nav a")) {
     if (a.dataset.route === route.name) a.setAttribute("aria-current", "page");
@@ -181,6 +183,7 @@ async function start() {
 
 document.getElementById("skip").addEventListener("click", (e) => { e.preventDefault(); main.focus(); });
 window.addEventListener("hashchange", () => render({ moveFocus: true }));
+window.addEventListener("pagehide", stopReading); // speech would otherwise go on after a reload
 window.addEventListener("online", setStatus);
 window.addEventListener("offline", setStatus);
 window.addEventListener("beforeinstallprompt", (e) => {

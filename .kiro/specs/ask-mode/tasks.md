@@ -34,6 +34,10 @@ Each task names the requirements it satisfies and the plan task it advances. Com
   - [ ] 6.1 Airplane-mode run on the demo Android phone: answer, refusal and sensitive-topic cases. _R1.3_
   - [ ] 6.2 Measure latency against the budgets and record the numbers. _R1.1_
 
+- [~] 7. Read aloud (plan 3.10)
+  - [x] 7.1 On-device voice choice, spoken text, and the button on the answer card and refusal, with tests. _R8_
+  - [ ] 7.2 Check on the demo Android phone in airplane mode: a voice is found and speaks. _R8.3_
+
 ## Notes
 - 2026-11-27: built in `app/src/ask*.js` and `sentences.js`, keyword-only, without the optional semantic boost. Two
   settings were added to `ask.json`: `neighbourRatio` and `extraRatio` (a further quote must match nearly as well as the

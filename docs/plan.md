@@ -45,6 +45,7 @@ Status: [ ] not started, [~] in progress, [x] done
 - [CUT] 3.6 ~~Offline map + timeline linked to articles. Nov 24-29. Dep 3.2~~
 - [CUT] 3.7 ~~Quizzes from passages, source shown. Nov 26-29. Dep 3.3~~
 - [CUT] 3.8 ~~Device tier selector + settings. Nov 27-28. Dep 3.5~~
+- [~] 3.10 Ask replies read aloud with on-device voices. Added 2026-11-28. Dep 3.4 (built and checked in a desktop browser; airplane mode on the demo phone not tested)
 - [ ] 3.9 Design pass: empty/error/low-power, a11y, reduced motion. Nov 29-30. Dep 3.4
 
 ### WP4 Evaluation

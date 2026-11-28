@@ -5,6 +5,7 @@ import { ask, checkQuestion } from "./ask.js";
 import { el } from "./dom.js";
 import { dropSearchEngine, searchEngine } from "./engine.js";
 import { setSearchQuery } from "./search-screen.js";
+import { readAloudControl, stopReading } from "./speech.js";
 
 const RECENT = 5;
 let draft = "";
@@ -33,6 +34,7 @@ function answerCard(card) {
     el("p", { className: "muted" },
       `Quoted from ${card.passagesUsed} ${card.passagesUsed === 1 ? "passage" : "passages"}. Keyword search: check that each quote answers your question.`),
     card.sensitiveNote && el("p", { className: "card caution" }, card.sensitiveNote),
+    readAloudControl(card),
     ...card.extracts.map((x) => el("article", { className: "card" },
       el("blockquote", {}, x.text),
       el("p", { className: "muted" }, `${[x.title, ...x.headingPath].join(" › ")} · ${x.license}`),
@@ -46,6 +48,7 @@ function refusalCard(result) {
   return el("div", { className: "card" },
     el("h2", { tabIndex: -1 }, "The pack does not cover this question."),
     el("p", {}, "You asked: ", el("strong", {}, result.question)),
+    readAloudControl(result),
     result.related.length > 0 && el("p", {}, "These articles may be related. They are not an answer:"),
     el("ul", { className: "list" }, ...result.related.map((a) => el("li", {}, el("a", { href: articleHref(a.articleId) }, a.title)))),
     el("button", { type: "button", onclick: () => { setSearchQuery(result.question); location.hash = "#/search"; } },
@@ -80,6 +83,7 @@ export function askScreen(pack) {
 
   async function run(question, { focus }) {
     const mine = ++turn;
+    stopReading();
     status.textContent = "Looking in the pack...";
     result.replaceChildren();
     let engine = null;

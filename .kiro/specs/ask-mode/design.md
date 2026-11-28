@@ -1,6 +1,6 @@
 # Ask mode: design
 
-Implements: requirements.md (R1 to R7). Runs in the PWA; uses the search worker.
+Implements: requirements.md (R1 to R8). Runs in the PWA; uses the search worker.
 
 ## Overview
 ```
@@ -47,6 +47,13 @@ type AskConfig = { threshold: { keyword: number; hybrid: number }; relatedFloor:
   badge, "Open in article"), "Show full passage" toggle, optional professional-advice note, mode badge when keyword-only.
 - Refusal: "The pack does not cover this question." plus related articles and "Search these words".
 - Empty state: example questions generated from pack passages (stored in the pack so no model is needed).
+
+## Read aloud
+`app/src/speech.js` uses the browser's speech synthesis. A browser can list voices that run on a server, so only voices
+with `localService === true` and an English language are used; the Content Security Policy cannot block speech
+traffic. The button reads the card sentence by sentence (long utterances are cut off by some browsers): the
+professional-advice note, then each quote followed by its source title; or the refusal and its related titles. With no
+usable voice the card says so. Navigation, a new question and leaving the page stop the reading.
 
 ## Budgets (confirm on the demo Android phone)
 | Measure | Target |
