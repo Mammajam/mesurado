@@ -56,7 +56,7 @@ Status: [ ] not started, [~] in progress, [x] done
 
 ### WP5 Demo, write-up, submission
 - [ ] 5.1 Feature freeze tag. Dec 1. Dep 3.9, 4.4
-- [~] 5.2 Deploy PWA to public URL. Nov 30-Dec 1. Dep 3.9 (2026-11-28: `node app/publish.mjs` ready, tested offline below a subpath; not published)
+- [~] 5.2 Deploy PWA to public URL. Nov 30-Dec 1. Dep 3.9 (2026-11-28: published at https://mammajam.github.io/mesurado/ from 13f0938 with the benchmark page; checked online in a desktop browser, offline not yet checked on this address; publish again from the freeze tag)
 - [ ] 5.3 README, setup, license, attribution. Nov 30-Dec 1. Dep 2.4
 - [ ] 5.4 Kiro usage write-up (counts, paths). Nov 29-Dec 1. Dep 1.4, 4.3
 - [ ] 5.5 Record demo: airplane-mode take + 60 s backup. Dec 1-2. Dep 5.1, 5.2

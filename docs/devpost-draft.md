@@ -54,7 +54,7 @@ on-device model, speed or offline results on a phone. The questions were drafted
 **Built with:** javascript, python, progressive-web-app, service-workers, web-workers, node.js, wikipedia, pytest,
 hypothesis, fast-check, mcp, uv. Add `kiro` once the Kiro section below is true.
 
-**"Try it out" link:** https://github.com/Mammajam/mesurado (add the app address after deployment)
+**"Try it out" links:** https://mammajam.github.io/mesurado/ and https://github.com/Mammajam/mesurado
 
 **Image gallery:** screenshots still to be taken. **Demo video URL:** not recorded yet.
 
@@ -64,7 +64,7 @@ hypothesis, fast-check, mcp, uv. Add `kiro` once the Kiro section below is true.
 |---|---|
 | Category | Resurrection |
 | Repository | https://github.com/Mammajam/mesurado (public, MIT detected by GitHub, `.kiro/` committed) |
-| Working demo URL | not deployed yet |
+| Working demo URL | https://mammajam.github.io/mesurado/ |
 | Testing instructions | No login. Open the address in Chrome, wait for "Ready to use without internet", turn on airplane mode, then try Search and Ask ("Who was William Tubman?" answers; "How do I fix a car engine?" is refused). |
 | Sponsor / special prizes, bonus prizes | **[YOU]** (blog and social posts were cut from the plan) |
 | Country of residence, age and eligibility boxes | **[YOU]** |

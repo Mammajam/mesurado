@@ -6,6 +6,8 @@ openly licensed content pack is built once, saved on a phone, and works with no 
 Entry for Kiroween 2026, Resurrection track. The plan and the architecture are in [docs/brief.md](docs/brief.md) and
 [docs/plan.md](docs/plan.md); the Kiro specs, steering files and hooks are in [.kiro/](.kiro/).
 
+Try it: https://mammajam.github.io/mesurado/ (wait for "Ready to use without internet", then it works offline).
+
 ## Status
 
 | Part | State |
