@@ -1,7 +1,9 @@
 # Devpost draft (Kiroween 2026)
 
 Draft text for the Devpost form, written 2026-11-28 from the repository. Saved on Devpost on 2026-11-28: the project
-overview step (name and elevator pitch); the draft is not submitted. Nothing else has been entered.
+overview step (name and elevator pitch), and on the project details step the story, tags and two links. The details
+step stays unticked until a demo video link is added. The additional info step is saved except the Kiro answer, which
+is empty, so that step is unticked too. The draft is not submitted.
 Update the numbers after the final run. Items marked **[YOU]** need your own answer.
 
 ## Project overview
@@ -29,6 +31,7 @@ Cape Mesurado, brings the offline encyclopedia back as a web app for a phone.
 - Search with suggestions and highlighted passages.
 - Ask: answers only by quoting passages from the pack, with a citation. If it cannot find a source, it refuses. It uses
   no generative model.
+- Ask can read a reply aloud using a voice on the device.
 
 ## How we built it
 A Python pipeline selects, cleans, splits, indexes and validates the pack. The app is plain JavaScript with a service
@@ -54,7 +57,7 @@ on-device model, speed or offline results on a phone. The questions were drafted
 **Built with:** javascript, python, progressive-web-app, service-workers, web-workers, node.js, wikipedia, pytest,
 hypothesis, fast-check, mcp, uv. Add `kiro` once the Kiro section below is true.
 
-**"Try it out" links:** https://mammajam.github.io/mesurado/ and https://github.com/Mammajam/mesurado
+**"Try it out" links:** https://mesurado-beta.vercel.app/ and https://github.com/Mammajam/mesurado (saved on Devpost)
 
 **Image gallery:** screenshots still to be taken. **Demo video URL:** not recorded yet.
 
@@ -64,7 +67,7 @@ hypothesis, fast-check, mcp, uv. Add `kiro` once the Kiro section below is true.
 |---|---|
 | Category | Resurrection |
 | Repository | https://github.com/Mammajam/mesurado (public, MIT detected by GitHub, `.kiro/` committed) |
-| Working demo URL | https://mammajam.github.io/mesurado/ |
+| Working demo URL | https://mesurado-beta.vercel.app/ |
 | Testing instructions | No login. Open the address in Chrome, wait for "Ready to use without internet", turn on airplane mode, then try Search and Ask ("Who was William Tubman?" answers; "How do I fix a car engine?" is refused). |
 | Sponsor / special prizes, bonus prizes | **[YOU]** (blog and social posts were cut from the plan) |
 | Country of residence, age and eligibility boxes | **[YOU]** |
@@ -80,8 +83,8 @@ hypothesis, fast-check, mcp, uv. Add `kiro` once the Kiro section below is true.
 **How the project meets the technology requirement** **[YOU, then rewrite]**
 
 What the repository holds: six specs with requirements, design and tasks; five steering files; two hook files; an MCP
-configuration for a custom `pack-validator` server; property-based tests. There is no custom agent and no Kiro power
-recorded.
+configuration for a custom `pack-validator` server; one custom agent (`pack-auditor`, added with Claude Code);
+property-based tests. There is no Kiro power. The steps for running these in Kiro are in `docs/kiro-run.md`.
 
 What the repository does not show: that any of this was used **in Kiro**. The commits record Claude Code, and the
 hooks have not been observed firing in Kiro. Write this answer only from what you actually do in Kiro: which Kiro app,

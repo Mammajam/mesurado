@@ -6,7 +6,8 @@ openly licensed content pack is built once, saved on a phone, and works with no 
 Entry for Kiroween 2026, Resurrection track. The plan and the architecture are in [docs/brief.md](docs/brief.md) and
 [docs/plan.md](docs/plan.md); the Kiro specs, steering files and hooks are in [.kiro/](.kiro/).
 
-Try it: https://mammajam.github.io/mesurado/ (wait for "Ready to use without internet", then it works offline).
+Try it: https://mesurado-beta.vercel.app/ (wait for "Ready to use without internet", then it works offline). A copy with
+the phone benchmark page is at https://mammajam.github.io/mesurado/.
 
 ## Status
 
@@ -87,6 +88,16 @@ node app/publish.mjs
 Add `--push` to publish: the built files are added as a commit on the `gh-pages` branch, which GitHub Pages serves
 (repository Settings, Pages). It refuses to publish code that is not committed and pushed to `main`. Add `--bench` to
 include the [phone benchmark page](docs/device-run.md). The pack is built on your computer because it is not in git.
+
+For Vercel (needs the Vercel CLI, signed in), build and deploy the folder as it is:
+
+```bash
+node app/build.mjs
+```
+
+```bash
+vercel deploy app/dist --prod --yes --project mesurado
+```
 
 ## How Ask decides
 

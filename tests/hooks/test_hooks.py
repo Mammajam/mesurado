@@ -12,7 +12,8 @@ from tools.hooks import checklist, on_pack_change
 
 ROOT = Path(__file__).resolve().parents[2]
 HOOKS = ROOT / ".kiro" / "hooks"
-KNOWN_TRIGGERS = {"FileSave", "FileCreate", "FileDelete", "AgentStop", "PostToolUse", "PreToolUse", "PromptSubmit", "Manual"}
+# Trigger strings shown in https://kiro.dev/docs/hooks/ (read 2026-11-28). Not yet observed firing in Kiro (task 6.3).
+KNOWN_TRIGGERS = {"PostFileSave", "Stop"}
 
 
 @pytest.mark.parametrize("name", ["on-pack-change", "on-spec-change"])

@@ -4,7 +4,7 @@
     {
       "name": "Check the pack after it changes",
       "description": "When the pack or app/config/ask.json is written, run the pack validator and the desktop evaluation and write eval/results/latest.md. Skips itself if nothing changed since the last check.",
-      "trigger": "FileSave",
+      "trigger": "PostFileSave",
       "matcher": "pipeline/out/.*|pack/manifest\\.json|app/config/ask\\.json",
       "action": {
         "type": "command",
@@ -16,7 +16,7 @@
     {
       "name": "Check the pack at the end of an agent turn",
       "description": "Catches pack changes made by a build command, which a file trigger can miss. The script exits at once when the fingerprint is unchanged.",
-      "trigger": "AgentStop",
+      "trigger": "Stop",
       "action": {
         "type": "command",
         "command": "uv run --python 3.12 python tools/hooks/on_pack_change.py"
