@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0-dev-tuned",
+  "note": "Keyword threshold and sentence score chosen from the dev-split sweep sweep-20261127T221311Z-3387072c. The hybrid threshold is not tuned (no hybrid mode).",
+  "mode": "keyword",
+  "threshold": {
+    "keyword": 0.55,
+    "hybrid": 0.7
+  },
+  "relatedFloor": 0.3,
+  "searchLimit": 8,
+  "maxExtracts": 3,
+  "maxPassages": 3,
+  "sentenceScoreMin": 0.7,
+  "termPower": 0.25,
+  "neighbourRatio": 0.8,
+  "extraRatio": 0.9,
+  "maxQuestionChars": 300,
+  "tuned": {
+    "split": "dev",
+    "run": "sweep-20261127T221311Z-3387072c",
+    "pack": "3387072ca40594b7e2b5d938bc80d3a89ce471dff48d319ab4fe02dfb3b95194",
+    "questions": "1.0.0-draft"
+  }
+}

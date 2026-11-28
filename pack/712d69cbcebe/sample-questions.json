@@ -1,0 +1,282 @@
+[
+ {
+  "subject": "geography",
+  "question": "What is Accra?",
+  "passage": "wp:Accra#000",
+  "article": "wp:Accra",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Montserrado County?",
+  "passage": "wp:Montserrado_County#000",
+  "article": "wp:Montserrado_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Sapo National Park?",
+  "passage": "wp:Sapo_National_Park#000",
+  "article": "wp:Sapo_National_Park",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Gulf of Guinea?",
+  "passage": "wp:Gulf_of_Guinea#000",
+  "article": "wp:Gulf_of_Guinea",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Nimba County?",
+  "passage": "wp:Nimba_County#000",
+  "article": "wp:Nimba_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Bong County?",
+  "passage": "wp:Bong_County#000",
+  "article": "wp:Bong_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Grand Cape Mount County?",
+  "passage": "wp:Grand_Cape_Mount_County#000",
+  "article": "wp:Grand_Cape_Mount_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Lofa County?",
+  "passage": "wp:Lofa_County#000",
+  "article": "wp:Lofa_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Margibi County?",
+  "passage": "wp:Margibi_County#000",
+  "article": "wp:Margibi_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Maryland County?",
+  "passage": "wp:Maryland_County#000",
+  "article": "wp:Maryland_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Sinoe County?",
+  "passage": "wp:Sinoe_County#000",
+  "article": "wp:Sinoe_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Grand Gedeh County?",
+  "passage": "wp:Grand_Gedeh_County#000",
+  "article": "wp:Grand_Gedeh_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Mount Richard-Molard?",
+  "passage": "wp:Mount_Richard-Molard#000",
+  "article": "wp:Mount_Richard-Molard",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "What is Grand Bassa County?",
+  "passage": "wp:Grand_Bassa_County#000",
+  "article": "wp:Grand_Bassa_County",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "geography",
+  "question": "Where does the name Sierra Leone come from?",
+  "passage": "wp:Sierra_Leone#002",
+  "article": "wp:Sierra_Leone",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "geography",
+  "question": "Where does the name Nigeria come from?",
+  "passage": "wp:Nigeria#003",
+  "article": "wp:Nigeria",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "geography",
+  "question": "Where does the name Lagos come from?",
+  "passage": "wp:Lagos#003",
+  "article": "wp:Lagos",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "geography",
+  "question": "Where does the name Abidjan come from?",
+  "passage": "wp:Abidjan#001",
+  "article": "wp:Abidjan",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "geography",
+  "question": "What is the history of Burkina Faso?",
+  "passage": "wp:Burkina_Faso#003",
+  "article": "wp:Burkina_Faso",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "geography",
+  "question": "Where does the name Mali come from?",
+  "passage": "wp:Mali#003",
+  "article": "wp:Mali",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "history",
+  "question": "What is African Union?",
+  "passage": "wp:African_Union#000",
+  "article": "wp:African_Union",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What was Decolonisation of Africa?",
+  "passage": "wp:Decolonisation_of_Africa#000",
+  "article": "wp:Decolonisation_of_Africa",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What was Sierra Leone Civil War?",
+  "passage": "wp:Sierra_Leone_Civil_War#000",
+  "article": "wp:Sierra_Leone_Civil_War",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "Who is Leymah Gbowee?",
+  "passage": "wp:Leymah_Gbowee#000",
+  "article": "wp:Leymah_Gbowee",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What are Americo-Liberian people?",
+  "passage": "wp:Americo-Liberian_people#000",
+  "article": "wp:Americo-Liberian_people",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What was First Liberian Civil War?",
+  "passage": "wp:First_Liberian_Civil_War#000",
+  "article": "wp:First_Liberian_Civil_War",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What was Songhai Empire?",
+  "passage": "wp:Songhai_Empire#000",
+  "article": "wp:Songhai_Empire",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "Who was William Tolbert?",
+  "passage": "wp:William_Tolbert#000",
+  "article": "wp:William_Tolbert",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What was Joseph Jenkins Roberts?",
+  "passage": "wp:Joseph_Jenkins_Roberts#000",
+  "article": "wp:Joseph_Jenkins_Roberts",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What was Second Liberian Civil War?",
+  "passage": "wp:Second_Liberian_Civil_War#000",
+  "article": "wp:Second_Liberian_Civil_War",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "Who was William Tubman?",
+  "passage": "wp:William_Tubman#000",
+  "article": "wp:William_Tubman",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What was Organisation of African Unity?",
+  "passage": "wp:Organisation_of_African_Unity#000",
+  "article": "wp:Organisation_of_African_Unity",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "What is Liberian Declaration of Independence?",
+  "passage": "wp:Liberian_Declaration_of_Independence#000",
+  "article": "wp:Liberian_Declaration_of_Independence",
+  "method": "rule-based:lead"
+ },
+ {
+  "subject": "history",
+  "question": "Where does the name Asante Empire come from?",
+  "passage": "wp:Asante_Empire#002",
+  "article": "wp:Asante_Empire",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "history",
+  "question": "What is the economy of Ethiopia like?",
+  "passage": "wp:Ethiopia#040",
+  "article": "wp:Ethiopia",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "history",
+  "question": "How is Mali Empire governed?",
+  "passage": "wp:Mali_Empire#014",
+  "article": "wp:Mali_Empire",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "history",
+  "question": "What is the history of Timbuktu?",
+  "passage": "wp:Timbuktu#006",
+  "article": "wp:Timbuktu",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "history",
+  "question": "What is the history of Dahomey?",
+  "passage": "wp:Dahomey#003",
+  "article": "wp:Dahomey",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "history",
+  "question": "What is the economy of Sokoto Caliphate like?",
+  "passage": "wp:Sokoto_Caliphate#033",
+  "article": "wp:Sokoto_Caliphate",
+  "method": "rule-based:heading"
+ },
+ {
+  "subject": "history",
+  "question": "What is the economy of Kanem–Bornu Empire like?",
+  "passage": "wp:Kanem–Bornu_Empire#040",
+  "article": "wp:Kanem–Bornu_Empire",
+  "method": "rule-based:heading"
+ }
+]

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Mesurado benchmark</title>
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="bench.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="./">Mesurado</a></header>
+  <main>
+    <h1>Device benchmark</h1>
+    <p>Runs the demo flow, then the question set twice, on this device, and saves the timings and results to a file. For the offline proof, turn on airplane mode first.</p>
+    <div id="facts" class="card"><p>Checking this build...</p></div>
+    <div id="controls" hidden>
+      <label for="model">Device model (for example: Pixel 6a)</label>
+      <input type="text" id="model" autocomplete="off">
+      <label for="split">Question half</label>
+      <select id="split">
+        <option value="dev">dev (practice)</option>
+        <option value="test">test (final run only)</option>
+      </select>
+      <p id="final-row" hidden><label><input type="checkbox" id="final"> This is the one final run</label></p>
+      <p><button type="button" id="start">Start</button></p>
+    </div>
+    <p id="progress" role="status"></p>
+    <p id="problem" class="problem" role="alert"></p>
+    <div id="result"></div>
+    <div id="demo"></div>
+  </main>
+</body>
+</html>

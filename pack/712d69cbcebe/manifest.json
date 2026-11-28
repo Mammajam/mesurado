@@ -1,0 +1,1764 @@
+{
+ "items": [
+  {
+   "id": "wp:Liberia",
+   "type": "article",
+   "title": "Liberia",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Liberia&oldid=1385762351",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Liberia&action=history",
+   "revision": "1385762351",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.5,
+    "lon": -9.5,
+    "precision": "page"
+   },
+   "text_file": "articles/Liberia-4fa4e2.txt"
+  },
+  {
+   "id": "wp:History_of_Liberia",
+   "type": "article",
+   "title": "History of Liberia",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=History_of_Liberia&oldid=1384443936",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=History_of_Liberia&action=history",
+   "revision": "1384443936",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/History_of_Liberia-7507e1.txt"
+  },
+  {
+   "id": "wp:American_Colonization_Society",
+   "type": "article",
+   "title": "American Colonization Society",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=American_Colonization_Society&oldid=1383359482",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=American_Colonization_Society&action=history",
+   "revision": "1383359482",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/American_Colonization_Society-302805.txt"
+  },
+  {
+   "id": "wp:Monrovia",
+   "type": "article",
+   "title": "Monrovia",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Monrovia&oldid=1382462959",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Monrovia&action=history",
+   "revision": "1382462959",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.31333333,
+    "lon": -10.80138889,
+    "precision": "page"
+   },
+   "text_file": "articles/Monrovia-320d53.txt"
+  },
+  {
+   "id": "wp:Joseph_Jenkins_Roberts",
+   "type": "article",
+   "title": "Joseph Jenkins Roberts",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Joseph_Jenkins_Roberts&oldid=1384704590",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Joseph_Jenkins_Roberts&action=history",
+   "revision": "1384704590",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Joseph_Jenkins_Roberts-4715c1.txt"
+  },
+  {
+   "id": "wp:Liberian_Declaration_of_Independence",
+   "type": "article",
+   "title": "Liberian Declaration of Independence",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Liberian_Declaration_of_Independence&oldid=1375042153",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Liberian_Declaration_of_Independence&action=history",
+   "revision": "1375042153",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Liberian_Declaration_of_Independence-a5db5a.txt"
+  },
+  {
+   "id": "wp:Americo-Liberian_people",
+   "type": "article",
+   "title": "Americo-Liberian people",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Americo-Liberian_people&oldid=1386059590",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Americo-Liberian_people&action=history",
+   "revision": "1386059590",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Americo-Liberian_people-02b85d.txt"
+  },
+  {
+   "id": "wp:Cape_Mesurado",
+   "type": "article",
+   "title": "Cape Mesurado",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Cape_Mesurado&oldid=1362489448",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Cape_Mesurado&action=history",
+   "revision": "1362489448",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.31333333,
+    "lon": -10.80777778,
+    "precision": "page"
+   },
+   "text_file": "articles/Cape_Mesurado-26c307.txt"
+  },
+  {
+   "id": "wp:William_Tubman",
+   "type": "article",
+   "title": "William Tubman",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=William_Tubman&oldid=1379371502",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=William_Tubman&action=history",
+   "revision": "1379371502",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/William_Tubman-3d8baf.txt"
+  },
+  {
+   "id": "wp:William_Tolbert",
+   "type": "article",
+   "title": "William Tolbert",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=William_Tolbert&oldid=1368504862",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=William_Tolbert&action=history",
+   "revision": "1368504862",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/William_Tolbert-0a1fee.txt"
+  },
+  {
+   "id": "wp:Samuel_Doe",
+   "type": "article",
+   "title": "Samuel Doe",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Samuel_Doe&oldid=1382117234",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Samuel_Doe&action=history",
+   "revision": "1382117234",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Samuel_Doe-b90808.txt"
+  },
+  {
+   "id": "wp:Charles_Taylor_(Liberian_politician)",
+   "type": "article",
+   "title": "Charles Taylor (Liberian politician)",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Charles_Taylor_%28Liberian_politician%29&oldid=1384320538",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Charles_Taylor_%28Liberian_politician%29&action=history",
+   "revision": "1384320538",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Charles_Taylor__Liberian_politician_-ae75da.txt"
+  },
+  {
+   "id": "wp:First_Liberian_Civil_War",
+   "type": "article",
+   "title": "First Liberian Civil War",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=First_Liberian_Civil_War&oldid=1384631857",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=First_Liberian_Civil_War&action=history",
+   "revision": "1384631857",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/First_Liberian_Civil_War-c2b116.txt"
+  },
+  {
+   "id": "wp:Second_Liberian_Civil_War",
+   "type": "article",
+   "title": "Second Liberian Civil War",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Second_Liberian_Civil_War&oldid=1384600403",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Second_Liberian_Civil_War&action=history",
+   "revision": "1384600403",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Second_Liberian_Civil_War-dda6d2.txt"
+  },
+  {
+   "id": "wp:Ellen_Johnson_Sirleaf",
+   "type": "article",
+   "title": "Ellen Johnson Sirleaf",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Ellen_Johnson_Sirleaf&oldid=1383751266",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Ellen_Johnson_Sirleaf&action=history",
+   "revision": "1383751266",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Ellen_Johnson_Sirleaf-77886f.txt"
+  },
+  {
+   "id": "wp:Leymah_Gbowee",
+   "type": "article",
+   "title": "Leymah Gbowee",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Leymah_Gbowee&oldid=1380262912",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Leymah_Gbowee&action=history",
+   "revision": "1380262912",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Leymah_Gbowee-3f49da.txt"
+  },
+  {
+   "id": "wp:Western_African_Ebola_epidemic",
+   "type": "article",
+   "title": "Western African Ebola epidemic",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Western_African_Ebola_epidemic&oldid=1384198540",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Western_African_Ebola_epidemic&action=history",
+   "revision": "1384198540",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Western_African_Ebola_epidemic-e9a92e.txt"
+  },
+  {
+   "id": "wp:Firestone_Natural_Rubber_Company",
+   "type": "article",
+   "title": "Firestone Natural Rubber Company",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Firestone_Natural_Rubber_Company&oldid=1382700751",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Firestone_Natural_Rubber_Company&action=history",
+   "revision": "1382700751",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Firestone_Natural_Rubber_Company-8ea35c.txt"
+  },
+  {
+   "id": "wp:Politics_of_Liberia",
+   "type": "article",
+   "title": "Politics of Liberia",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Politics_of_Liberia&oldid=1369200585",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Politics_of_Liberia&action=history",
+   "revision": "1369200585",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Politics_of_Liberia-3c9101.txt"
+  },
+  {
+   "id": "wp:Economy_of_Liberia",
+   "type": "article",
+   "title": "Economy of Liberia",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Economy_of_Liberia&oldid=1378716079",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Economy_of_Liberia&action=history",
+   "revision": "1378716079",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Economy_of_Liberia-41a5a8.txt"
+  },
+  {
+   "id": "wp:Ghana_Empire",
+   "type": "article",
+   "title": "Ghana Empire",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Ghana_Empire&oldid=1385488235",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Ghana_Empire&action=history",
+   "revision": "1385488235",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 15.66666667,
+    "lon": -8,
+    "precision": "page"
+   },
+   "text_file": "articles/Ghana_Empire-76bfc0.txt"
+  },
+  {
+   "id": "wp:Mali_Empire",
+   "type": "article",
+   "title": "Mali Empire",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Mali_Empire&oldid=1383590998",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Mali_Empire&action=history",
+   "revision": "1383590998",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Mali_Empire-bdbab3.txt"
+  },
+  {
+   "id": "wp:Mansa_Musa",
+   "type": "article",
+   "title": "Mansa Musa",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Mansa_Musa&oldid=1380333093",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Mansa_Musa&action=history",
+   "revision": "1380333093",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Mansa_Musa-fee18b.txt"
+  },
+  {
+   "id": "wp:Songhai_Empire",
+   "type": "article",
+   "title": "Songhai Empire",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Songhai_Empire&oldid=1385526331",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Songhai_Empire&action=history",
+   "revision": "1385526331",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Songhai_Empire-7a2bca.txt"
+  },
+  {
+   "id": "wp:Timbuktu",
+   "type": "article",
+   "title": "Timbuktu",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Timbuktu&oldid=1384192772",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Timbuktu&action=history",
+   "revision": "1384192772",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 16.77583333,
+    "lon": -3.00944444,
+    "precision": "page"
+   },
+   "text_file": "articles/Timbuktu-ae172b.txt"
+  },
+  {
+   "id": "wp:Trans-Saharan_trade",
+   "type": "article",
+   "title": "Trans-Saharan trade",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Trans-Saharan_trade&oldid=1381249502",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Trans-Saharan_trade&action=history",
+   "revision": "1381249502",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Trans-Saharan_trade-d25170.txt"
+  },
+  {
+   "id": "wp:Asante_Empire",
+   "type": "article",
+   "title": "Asante Empire",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Asante_Empire&oldid=1385723368",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Asante_Empire&action=history",
+   "revision": "1385723368",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.45,
+    "lon": -0.96666667,
+    "precision": "page"
+   },
+   "text_file": "articles/Asante_Empire-630554.txt"
+  },
+  {
+   "id": "wp:Oyo_Empire",
+   "type": "article",
+   "title": "Oyo Empire",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Oyo_Empire&oldid=1384959225",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Oyo_Empire&action=history",
+   "revision": "1384959225",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Oyo_Empire-408ed1.txt"
+  },
+  {
+   "id": "wp:Dahomey",
+   "type": "article",
+   "title": "Dahomey",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Dahomey&oldid=1385965886",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Dahomey&action=history",
+   "revision": "1385965886",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 7.18638889,
+    "lon": 1.99305556,
+    "precision": "page"
+   },
+   "text_file": "articles/Dahomey-01e987.txt"
+  },
+  {
+   "id": "wp:Kingdom_of_Benin",
+   "type": "article",
+   "title": "Kingdom of Benin",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Kingdom_of_Benin&oldid=1384520473",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Kingdom_of_Benin&action=history",
+   "revision": "1384520473",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.33333333,
+    "lon": 5.62222222,
+    "precision": "page"
+   },
+   "text_file": "articles/Kingdom_of_Benin-73586e.txt"
+  },
+  {
+   "id": "wp:Kanem–Bornu_Empire",
+   "type": "article",
+   "title": "Kanem–Bornu Empire",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Kanem%E2%80%93Bornu_Empire&oldid=1384943014",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Kanem%E2%80%93Bornu_Empire&action=history",
+   "revision": "1384943014",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Kanem_Bornu_Empire-7613bf.txt"
+  },
+  {
+   "id": "wp:Sokoto_Caliphate",
+   "type": "article",
+   "title": "Sokoto Caliphate",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Sokoto_Caliphate&oldid=1378665182",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Sokoto_Caliphate&action=history",
+   "revision": "1378665182",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 13.06722222,
+    "lon": 5.24777778,
+    "precision": "page"
+   },
+   "text_file": "articles/Sokoto_Caliphate-c41cb7.txt"
+  },
+  {
+   "id": "wp:Nok_culture",
+   "type": "article",
+   "title": "Nok culture",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Nok_culture&oldid=1368847651",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Nok_culture&action=history",
+   "revision": "1368847651",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 9.5,
+    "lon": 8,
+    "precision": "page"
+   },
+   "text_file": "articles/Nok_culture-6ed5db.txt"
+  },
+  {
+   "id": "wp:Atlantic_slave_trade",
+   "type": "article",
+   "title": "Atlantic slave trade",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Atlantic_slave_trade&oldid=1385871473",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Atlantic_slave_trade&action=history",
+   "revision": "1385871473",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Atlantic_slave_trade-4d12c8.txt"
+  },
+  {
+   "id": "wp:Scramble_for_Africa",
+   "type": "article",
+   "title": "Scramble for Africa",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Scramble_for_Africa&oldid=1385504677",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Scramble_for_Africa&action=history",
+   "revision": "1385504677",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Scramble_for_Africa-540608.txt"
+  },
+  {
+   "id": "wp:Berlin_Conference",
+   "type": "article",
+   "title": "Berlin Conference",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Berlin_Conference&oldid=1385059157",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Berlin_Conference&action=history",
+   "revision": "1385059157",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Berlin_Conference-fb5e15.txt"
+  },
+  {
+   "id": "wp:Decolonisation_of_Africa",
+   "type": "article",
+   "title": "Decolonisation of Africa",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Decolonisation_of_Africa&oldid=1385520708",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Decolonisation_of_Africa&action=history",
+   "revision": "1385520708",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Decolonisation_of_Africa-8f3e3d.txt"
+  },
+  {
+   "id": "wp:Pan-Africanism",
+   "type": "article",
+   "title": "Pan-Africanism",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Pan-Africanism&oldid=1379651664",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Pan-Africanism&action=history",
+   "revision": "1379651664",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Pan-Africanism-05a30b.txt"
+  },
+  {
+   "id": "wp:Kwame_Nkrumah",
+   "type": "article",
+   "title": "Kwame Nkrumah",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Kwame_Nkrumah&oldid=1384444392",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Kwame_Nkrumah&action=history",
+   "revision": "1384444392",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Kwame_Nkrumah-caebce.txt"
+  },
+  {
+   "id": "wp:Organisation_of_African_Unity",
+   "type": "article",
+   "title": "Organisation of African Unity",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Organisation_of_African_Unity&oldid=1362717692",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Organisation_of_African_Unity&action=history",
+   "revision": "1362717692",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Organisation_of_African_Unity-151cda.txt"
+  },
+  {
+   "id": "wp:African_Union",
+   "type": "article",
+   "title": "African Union",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=African_Union&oldid=1386032102",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=African_Union&action=history",
+   "revision": "1386032102",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/African_Union-8ac060.txt"
+  },
+  {
+   "id": "wp:ECOWAS",
+   "type": "article",
+   "title": "ECOWAS",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=ECOWAS&oldid=1385660644",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=ECOWAS&action=history",
+   "revision": "1385660644",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 9.04194444,
+    "lon": 7.525,
+    "precision": "page"
+   },
+   "text_file": "articles/ECOWAS-0126e9.txt"
+  },
+  {
+   "id": "wp:Ethiopia",
+   "type": "article",
+   "title": "Ethiopia",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Ethiopia&oldid=1383283274",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Ethiopia&action=history",
+   "revision": "1383283274",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 9,
+    "lon": 39,
+    "precision": "page"
+   },
+   "text_file": "articles/Ethiopia-2753f1.txt"
+  },
+  {
+   "id": "wp:Sierra_Leone_Civil_War",
+   "type": "article",
+   "title": "Sierra Leone Civil War",
+   "subject": "history",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Sierra_Leone_Civil_War&oldid=1382280000",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Sierra_Leone_Civil_War&action=history",
+   "revision": "1382280000",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Sierra_Leone_Civil_War-8ffbf1.txt"
+  },
+  {
+   "id": "wp:Geography_of_Liberia",
+   "type": "article",
+   "title": "Geography of Liberia",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Geography_of_Liberia&oldid=1340126655",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Geography_of_Liberia&action=history",
+   "revision": "1340126655",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Geography_of_Liberia-6c5bad.txt"
+  },
+  {
+   "id": "wp:Montserrado_County",
+   "type": "article",
+   "title": "Montserrado County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Montserrado_County&oldid=1376840501",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Montserrado_County&action=history",
+   "revision": "1376840501",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.5,
+    "lon": -10.5,
+    "precision": "page"
+   },
+   "text_file": "articles/Montserrado_County-8063fa.txt"
+  },
+  {
+   "id": "wp:Bong_County",
+   "type": "article",
+   "title": "Bong County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Bong_County&oldid=1375147641",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Bong_County&action=history",
+   "revision": "1375147641",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Bong_County-674edf.txt"
+  },
+  {
+   "id": "wp:Nimba_County",
+   "type": "article",
+   "title": "Nimba County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Nimba_County&oldid=1376933176",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Nimba_County&action=history",
+   "revision": "1376933176",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.75,
+    "lon": -8.75,
+    "precision": "page"
+   },
+   "text_file": "articles/Nimba_County-c4daa7.txt"
+  },
+  {
+   "id": "wp:Lofa_County",
+   "type": "article",
+   "title": "Lofa County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Lofa_County&oldid=1376738730",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Lofa_County&action=history",
+   "revision": "1376738730",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 7.91666667,
+    "lon": -10,
+    "precision": "page"
+   },
+   "text_file": "articles/Lofa_County-82ab8a.txt"
+  },
+  {
+   "id": "wp:Grand_Bassa_County",
+   "type": "article",
+   "title": "Grand Bassa County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Grand_Bassa_County&oldid=1375953736",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Grand_Bassa_County&action=history",
+   "revision": "1375953736",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Grand_Bassa_County-f06046.txt"
+  },
+  {
+   "id": "wp:Grand_Gedeh_County",
+   "type": "article",
+   "title": "Grand Gedeh County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Grand_Gedeh_County&oldid=1385800325",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Grand_Gedeh_County&action=history",
+   "revision": "1385800325",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Grand_Gedeh_County-26b8bd.txt"
+  },
+  {
+   "id": "wp:Maryland_County",
+   "type": "article",
+   "title": "Maryland County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Maryland_County&oldid=1377294365",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Maryland_County&action=history",
+   "revision": "1377294365",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 4.75,
+    "lon": -7.75,
+    "precision": "page"
+   },
+   "text_file": "articles/Maryland_County-14c98b.txt"
+  },
+  {
+   "id": "wp:Sinoe_County",
+   "type": "article",
+   "title": "Sinoe County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Sinoe_County&oldid=1378719480",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Sinoe_County&action=history",
+   "revision": "1378719480",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.33333333,
+    "lon": -8.66666667,
+    "precision": "page"
+   },
+   "text_file": "articles/Sinoe_County-a6d9ff.txt"
+  },
+  {
+   "id": "wp:Grand_Cape_Mount_County",
+   "type": "article",
+   "title": "Grand Cape Mount County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Grand_Cape_Mount_County&oldid=1375953769",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Grand_Cape_Mount_County&action=history",
+   "revision": "1375953769",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Grand_Cape_Mount_County-dd7cef.txt"
+  },
+  {
+   "id": "wp:Margibi_County",
+   "type": "article",
+   "title": "Margibi County",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Margibi_County&oldid=1376411200",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Margibi_County&action=history",
+   "revision": "1376411200",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.5,
+    "lon": -10.25,
+    "precision": "page"
+   },
+   "text_file": "articles/Margibi_County-9fa460.txt"
+  },
+  {
+   "id": "wp:Buchanan,_Liberia",
+   "type": "article",
+   "title": "Buchanan, Liberia",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Buchanan%2C_Liberia&oldid=1377127478",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Buchanan%2C_Liberia&action=history",
+   "revision": "1377127478",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.88083333,
+    "lon": -10.04666667,
+    "precision": "page"
+   },
+   "text_file": "articles/Buchanan__Liberia-bdc3dd.txt"
+  },
+  {
+   "id": "wp:Harper,_Liberia",
+   "type": "article",
+   "title": "Harper, Liberia",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Harper%2C_Liberia&oldid=1377786701",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Harper%2C_Liberia&action=history",
+   "revision": "1377786701",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 4.36666667,
+    "lon": -7.71666667,
+    "precision": "page"
+   },
+   "text_file": "articles/Harper__Liberia-770acc.txt"
+  },
+  {
+   "id": "wp:Saint_Paul_River",
+   "type": "article",
+   "title": "Saint Paul River",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Saint_Paul_River&oldid=1358622525",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Saint_Paul_River&action=history",
+   "revision": "1358622525",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.41666667,
+    "lon": -10.71666667,
+    "precision": "page"
+   },
+   "text_file": "articles/Saint_Paul_River-efae67.txt"
+  },
+  {
+   "id": "wp:Mount_Richard-Molard",
+   "type": "article",
+   "title": "Mount Richard-Molard",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Mount_Richard-Molard&oldid=1369581705",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Mount_Richard-Molard&action=history",
+   "revision": "1369581705",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 7.6225,
+    "lon": -8.40555556,
+    "precision": "page"
+   },
+   "text_file": "articles/Mount_Richard-Molard-3802f3.txt"
+  },
+  {
+   "id": "wp:Lake_Piso",
+   "type": "article",
+   "title": "Lake Piso",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Lake_Piso&oldid=1371358367",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Lake_Piso&action=history",
+   "revision": "1371358367",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.73527778,
+    "lon": -11.25111111,
+    "precision": "page"
+   },
+   "text_file": "articles/Lake_Piso-904c3e.txt"
+  },
+  {
+   "id": "wp:Cestos_River",
+   "type": "article",
+   "title": "Cestos River",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Cestos_River&oldid=1359540291",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Cestos_River&action=history",
+   "revision": "1359540291",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.45,
+    "lon": -9.56666667,
+    "precision": "page"
+   },
+   "text_file": "articles/Cestos_River-3cabb0.txt"
+  },
+  {
+   "id": "wp:Mano_River",
+   "type": "article",
+   "title": "Mano River",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Mano_River&oldid=1336498404",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Mano_River&action=history",
+   "revision": "1336498404",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.92083333,
+    "lon": -11.50583333,
+    "precision": "page"
+   },
+   "text_file": "articles/Mano_River-726d82.txt"
+  },
+  {
+   "id": "wp:Sapo_National_Park",
+   "type": "article",
+   "title": "Sapo National Park",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Sapo_National_Park&oldid=1368794154",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Sapo_National_Park&action=history",
+   "revision": "1368794154",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.41111389,
+    "lon": -8.414625,
+    "precision": "page"
+   },
+   "text_file": "articles/Sapo_National_Park-1c7dda.txt"
+  },
+  {
+   "id": "wp:Upper_Guinean_forests",
+   "type": "article",
+   "title": "Upper Guinean forests",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Upper_Guinean_forests&oldid=1306002249",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Upper_Guinean_forests&action=history",
+   "revision": "1306002249",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Upper_Guinean_forests-b504df.txt"
+  },
+  {
+   "id": "wp:West_Africa",
+   "type": "article",
+   "title": "West Africa",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=West_Africa&oldid=1386047570",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=West_Africa&action=history",
+   "revision": "1386047570",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 12,
+    "lon": 3,
+    "precision": "page"
+   },
+   "text_file": "articles/West_Africa-0039ee.txt"
+  },
+  {
+   "id": "wp:Geography_of_Africa",
+   "type": "article",
+   "title": "Geography of Africa",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Geography_of_Africa&oldid=1380292679",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Geography_of_Africa&action=history",
+   "revision": "1380292679",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Geography_of_Africa-7f711b.txt"
+  },
+  {
+   "id": "wp:Sahara",
+   "type": "article",
+   "title": "Sahara",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Sahara&oldid=1380508422",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Sahara&action=history",
+   "revision": "1380508422",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 23,
+    "lon": 13,
+    "precision": "page"
+   },
+   "text_file": "articles/Sahara-11a5e8.txt"
+  },
+  {
+   "id": "wp:Sahel",
+   "type": "article",
+   "title": "Sahel",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Sahel&oldid=1383645456",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Sahel&action=history",
+   "revision": "1383645456",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Sahel-17e31c.txt"
+  },
+  {
+   "id": "wp:Niger_River",
+   "type": "article",
+   "title": "Niger River",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Niger_River&oldid=1385827672",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Niger_River&action=history",
+   "revision": "1385827672",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.32222222,
+    "lon": 6.46916667,
+    "precision": "page"
+   },
+   "text_file": "articles/Niger_River-e7a1b1.txt"
+  },
+  {
+   "id": "wp:Gulf_of_Guinea",
+   "type": "article",
+   "title": "Gulf of Guinea",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Gulf_of_Guinea&oldid=1366018503",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Gulf_of_Guinea&action=history",
+   "revision": "1366018503",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 0,
+    "lon": 0,
+    "precision": "page"
+   },
+   "text_file": "articles/Gulf_of_Guinea-bf3859.txt"
+  },
+  {
+   "id": "wp:Lake_Volta",
+   "type": "article",
+   "title": "Lake Volta",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Lake_Volta&oldid=1383411930",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Lake_Volta&action=history",
+   "revision": "1383411930",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.5,
+    "lon": 0,
+    "precision": "page"
+   },
+   "text_file": "articles/Lake_Volta-ecda5f.txt"
+  },
+  {
+   "id": "wp:Harmattan",
+   "type": "article",
+   "title": "Harmattan",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Harmattan&oldid=1383334096",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Harmattan&action=history",
+   "revision": "1383334096",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "text_file": "articles/Harmattan-8e8fca.txt"
+  },
+  {
+   "id": "wp:Sierra_Leone",
+   "type": "article",
+   "title": "Sierra Leone",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Sierra_Leone&oldid=1384894834",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Sierra_Leone&action=history",
+   "revision": "1384894834",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 8.5,
+    "lon": -12.1,
+    "precision": "page"
+   },
+   "text_file": "articles/Sierra_Leone-243450.txt"
+  },
+  {
+   "id": "wp:Guinea",
+   "type": "article",
+   "title": "Guinea",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Guinea&oldid=1384981775",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Guinea&action=history",
+   "revision": "1384981775",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 11,
+    "lon": -10,
+    "precision": "page"
+   },
+   "text_file": "articles/Guinea-7c15b1.txt"
+  },
+  {
+   "id": "wp:Ivory_Coast",
+   "type": "article",
+   "title": "Ivory Coast",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Ivory_Coast&oldid=1386013422",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Ivory_Coast&action=history",
+   "revision": "1386013422",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 8,
+    "lon": -5,
+    "precision": "page"
+   },
+   "text_file": "articles/Ivory_Coast-ff8ba4.txt"
+  },
+  {
+   "id": "wp:Ghana",
+   "type": "article",
+   "title": "Ghana",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Ghana&oldid=1383875064",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Ghana&action=history",
+   "revision": "1383875064",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 8.03,
+    "lon": -1.08,
+    "precision": "page"
+   },
+   "text_file": "articles/Ghana-4584bb.txt"
+  },
+  {
+   "id": "wp:Nigeria",
+   "type": "article",
+   "title": "Nigeria",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Nigeria&oldid=1385888850",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Nigeria&action=history",
+   "revision": "1385888850",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 8,
+    "lon": 10,
+    "precision": "page"
+   },
+   "text_file": "articles/Nigeria-60e423.txt"
+  },
+  {
+   "id": "wp:Senegal",
+   "type": "article",
+   "title": "Senegal",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Senegal&oldid=1384463039",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Senegal&action=history",
+   "revision": "1384463039",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 14,
+    "lon": -14,
+    "precision": "page"
+   },
+   "text_file": "articles/Senegal-54b573.txt"
+  },
+  {
+   "id": "wp:Mali",
+   "type": "article",
+   "title": "Mali",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Mali&oldid=1385705259",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Mali&action=history",
+   "revision": "1385705259",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 17,
+    "lon": -4,
+    "precision": "page"
+   },
+   "text_file": "articles/Mali-397f85.txt"
+  },
+  {
+   "id": "wp:Burkina_Faso",
+   "type": "article",
+   "title": "Burkina Faso",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Burkina_Faso&oldid=1385691999",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Burkina_Faso&action=history",
+   "revision": "1385691999",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 12.33333333,
+    "lon": -1.83333333,
+    "precision": "page"
+   },
+   "text_file": "articles/Burkina_Faso-b39059.txt"
+  },
+  {
+   "id": "wp:The_Gambia",
+   "type": "article",
+   "title": "The Gambia",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=The_Gambia&oldid=1383965879",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=The_Gambia&action=history",
+   "revision": "1383965879",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 13.45,
+    "lon": -16.575,
+    "precision": "page"
+   },
+   "text_file": "articles/The_Gambia-53862b.txt"
+  },
+  {
+   "id": "wp:Freetown",
+   "type": "article",
+   "title": "Freetown",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Freetown&oldid=1375881140",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Freetown&action=history",
+   "revision": "1375881140",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 8.48722222,
+    "lon": -13.23555556,
+    "precision": "page"
+   },
+   "text_file": "articles/Freetown-bc5ae8.txt"
+  },
+  {
+   "id": "wp:Conakry",
+   "type": "article",
+   "title": "Conakry",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Conakry&oldid=1385701902",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Conakry&action=history",
+   "revision": "1385701902",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 9.50916667,
+    "lon": -13.71222222,
+    "precision": "page"
+   },
+   "text_file": "articles/Conakry-8d4817.txt"
+  },
+  {
+   "id": "wp:Abidjan",
+   "type": "article",
+   "title": "Abidjan",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Abidjan&oldid=1384747974",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Abidjan&action=history",
+   "revision": "1384747974",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.31666667,
+    "lon": -4.03333333,
+    "precision": "page"
+   },
+   "text_file": "articles/Abidjan-840e25.txt"
+  },
+  {
+   "id": "wp:Accra",
+   "type": "article",
+   "title": "Accra",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Accra&oldid=1385482382",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Accra&action=history",
+   "revision": "1385482382",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 5.55,
+    "lon": -0.2,
+    "precision": "page"
+   },
+   "text_file": "articles/Accra-b23fa7.txt"
+  },
+  {
+   "id": "wp:Lagos",
+   "type": "article",
+   "title": "Lagos",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Lagos&oldid=1385884549",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Lagos&action=history",
+   "revision": "1385884549",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 6.45611111,
+    "lon": 3.39361111,
+    "precision": "page"
+   },
+   "text_file": "articles/Lagos-dc972f.txt"
+  },
+  {
+   "id": "wp:Dakar",
+   "type": "article",
+   "title": "Dakar",
+   "subject": "geography",
+   "source_url": "https://en.wikipedia.org/w/index.php?title=Dakar&oldid=1385580158",
+   "history_url": "https://en.wikipedia.org/w/index.php?title=Dakar&action=history",
+   "revision": "1385580158",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Wikipedia contributors; authors are listed in the page history",
+   "retrieved_at": "2026-11-16",
+   "modifications": [
+    "cleaned",
+    "split into passages"
+   ],
+   "coordinates": {
+    "lat": 14.69277778,
+    "lon": -17.44666667,
+    "precision": "page"
+   },
+   "text_file": "articles/Dakar-cf53f9.txt"
+  },
+  {
+   "id": "ne:admin_0_countries",
+   "type": "dataset",
+   "title": "Natural Earth admin 0 countries (1:50m)",
+   "subject": "geography",
+   "source_url": "https://www.naturalearthdata.com/",
+   "revision": "5.1.2",
+   "license": "PD",
+   "attribution": "Natural Earth (naturalearthdata.com), public domain",
+   "retrieved_at": "2026-11-17",
+   "modifications": [
+    "clipped to West Africa",
+    "simplified",
+    "projected to SVG"
+   ],
+   "file": "fallback-map.svg"
+  },
+  {
+   "id": "ne:admin_1_states_provinces",
+   "type": "dataset",
+   "title": "Natural Earth admin 1 states and provinces (1:10m), Liberia counties",
+   "subject": "geography",
+   "source_url": "https://www.naturalearthdata.com/",
+   "revision": "5.1.2",
+   "license": "PD",
+   "attribution": "Natural Earth (naturalearthdata.com), public domain",
+   "retrieved_at": "2026-11-17",
+   "modifications": [
+    "clipped to West Africa",
+    "simplified",
+    "projected to SVG"
+   ],
+   "file": "fallback-map.svg"
+  },
+  {
+   "id": "ne:rivers_lake_centerlines",
+   "type": "dataset",
+   "title": "Natural Earth rivers and lake centerlines (1:50m)",
+   "subject": "geography",
+   "source_url": "https://www.naturalearthdata.com/",
+   "revision": "5.1.2",
+   "license": "PD",
+   "attribution": "Natural Earth (naturalearthdata.com), public domain",
+   "retrieved_at": "2026-11-17",
+   "modifications": [
+    "clipped to West Africa",
+    "simplified",
+    "projected to SVG"
+   ],
+   "file": "fallback-map.svg"
+  }
+ ]
+}

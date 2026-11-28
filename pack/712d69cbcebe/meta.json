@@ -1,0 +1,19 @@
+{
+ "name": "dev",
+ "built": "2026-11-17",
+ "articles": 87,
+ "passages": 2826,
+ "subjects": [
+  "geography",
+  "history"
+ ],
+ "index": {
+  "passages": 2826,
+  "terms": 25050,
+  "keyword_bytes": 1516984,
+  "embedding_bytes": 1096766
+ },
+ "license": "CC-BY-SA-4.0",
+ "content_hash": "3387072ca40594b7e2b5d938bc80d3a89ce471dff48d319ab4fe02dfb3b95194",
+ "version": "2026-11-17+3387072c"
+}

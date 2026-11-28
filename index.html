@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only this site: the browser blocks any request to another host (offline-first rule). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="theme-color" content="#0e4f47">
+  <title>Mesurado</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" id="skip">Skip to content</a>
+  <header>
+    <a class="brand" href="#/">Mesurado</a>
+    <nav aria-label="Main">
+      <a href="#/ask" data-route="ask">Ask</a>
+      <a href="#/search" data-route="search">Search</a>
+      <a href="#/" data-route="home">Articles</a>
+      <a href="#/about" data-route="about">About</a>
+    </nav>
+  </header>
+  <p id="status" class="status" role="status"></p>
+  <main id="main" tabindex="-1">
+    <noscript>Mesurado needs JavaScript.</noscript>
+  </main>
+</body>
+</html>
