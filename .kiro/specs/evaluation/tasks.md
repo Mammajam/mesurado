@@ -3,7 +3,7 @@
 Each task names the requirements it satisfies and the plan task it advances. Commit with the plan id.
 Never-cut items (plan): 4.1, 4.2, 4.4. The property suite (4.3) is the main Kiro-depth evidence; keep at least the three core properties if time is short.
 
-- [ ] 1. Question set (plan 4.1)
+- [~] 1. Question set (plan 4.1)
   - [x] 1.1 Define the question schema and the preflight that resolves quotes to passages. _R1.2, R1.7_ (`eval/preflight.py`)
   - [x] 1.2 Write in-pack questions from the first passages: target 100 (fallback 60), at least a third paraphrased. _R1.1, R1.3_ (2026-11-27: fallback size, 60; drafted by Claude, review is 1.6)
   - [x] 1.3 Write out-of-pack questions (target 40, fallback 25): near misses, off-topic, after-the-sources. _R1.4_ (fallback size, 25: 12 near-miss, 8 off-topic, 5 after-sources)
@@ -23,14 +23,14 @@ Never-cut items (plan): 4.1, 4.2, 4.4. The property suite (4.3) is the main Kiro
   - [x] 3.1 `run.mjs --sweep`: dev split across thresholds, per search mode; table of answer, false-answer and over-refusal rates. _R4.1_ (keyword mode, the only mode built)
   - [x] 3.2 Write chosen thresholds into `ask.json` with the sweep run id; record the trade-off. _R4.2_ (2026-11-27: keyword values written; see `eval/results/ask-tuning.md`)
 
-- [ ] 4. Latency and offline proof (plan 4.2, 4.4)
+- [~] 4. Latency and offline proof (plan 4.2, 4.4)
   - [x] 4.1 Benchmark page (`bench.html`, `build.mjs --bench`) that runs the question set and the demo flow, records timings, and saves a file that `run.mjs --device` scores. _R3.3, R2.6_ (2026-11-28: tested in desktop Chrome on the dev half; not yet on a phone)
   - [x] 4.2 Offline proof: the server drops and records every request after the first load; zero requests asserted. _R2.7_ (desktop)
   - [x] 4.3 Device-run script and checklist for the demo phone (airplane mode, export, screenshots). _R7.1, R7.2_ (`docs/device-run.md`)
   - [ ] 4.4 One early dry run on the phone to find problems before the final run. _R7_
 
-- [ ] 5. Property-based test suite (plan 4.3)
-  - [x] 5.1 Collect properties from the feature specs under `tests/properties/` with spec-requirement comments. _R5.1, R5.3_ (2026-11-28: 6 properties, P1–P6, in tests/properties/ and app/test/properties.test.mjs; 19 Python + 3 JS tests, all pass)
+- [~] 5. Property-based test suite (plan 4.3)
+  - [x] 5.1 Collect properties from the feature specs under `tests/properties/` with spec-requirement comments. _R5.1, R5.3_ (2026-11-30, in Kiro: 6 properties, P1–P6; 19 Python + 3 JS tests. Only P3 and the JS P1/P2 run shipped code; the other Python properties are design-model tests, see tests/properties/README.md)
   - [ ] 5.2 Runner and summary (property count, generated cases) included in the report. _R5.2_
   - [x] 5.3 Core three first: citation resolution, refusal below threshold, license record completeness. _R5.1_
 

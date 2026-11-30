@@ -15,7 +15,7 @@ from hypothesis import strategies as st
 
 from pipeline.stages.clean import Block, CleanArticle, clean_html
 from pipeline.stages.passages import HARD_MAX, MAX_WORDS, MIN_STANDALONE, TARGET_MIN, split_article
-from pipeline.text import normalize_text, split_sentences, word_count
+from pipeline.text import _ABBREVIATIONS, normalize_text, split_sentences, word_count
 
 META = {"id": "wp:Test", "title": "Test", "subject": "history", "revision": "1"}
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -119,7 +119,7 @@ def test_sentence_splitting_handles_abbreviations_and_initials():
 
 
 @settings(max_examples=100, deadline=None)
-@given(st.lists(st.lists(st.text(alphabet="abcdefghijklmnopqrstuvwxyz", min_size=6, max_size=12), min_size=1, max_size=5).map(" ".join), min_size=1, max_size=10))
+@given(st.lists(st.lists(st.text(alphabet="abcdefghijklmnopqrstuvwxyz", min_size=6, max_size=12).filter(lambda w: w not in _ABBREVIATIONS), min_size=1, max_size=5).map(" ".join), min_size=1, max_size=10))
 def test_sentence_spans_are_ordered_clean_slices(parts):
     text = " ".join(p.capitalize() + "." for p in parts)
     spans = split_sentences(text)

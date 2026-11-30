@@ -1,6 +1,6 @@
 """Property-based tests for the pack validator.
 
-Spec: .kiro/specs/content-pipeline/requirements.md R6 (validation), R9 to R11; tasks.md 2.2.
+Spec: content-pipeline R6, R9 to R11 (validation); tasks 2.2.
 Property: validate() fails exactly when a required field is missing, a license is not allowed,
 offsets are wrong, a file or passage is orphaned, a forbidden term appears, or the hash is stale.
 """

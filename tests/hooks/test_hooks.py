@@ -91,11 +91,38 @@ def test_checklist_parsing():
 
 
 def test_doc_refs_and_covers():
-    doc = "(spec: content-pipeline R3.2 to R3.4; R6)"
+    doc = "(spec: content-pipeline R3.2 to R3.4, R6; tasks 4.1)"
     assert checklist.doc_refs(doc, "content-pipeline") == {"R3.2", "R3.3", "R3.4", "R6"}
     assert checklist.doc_refs(doc, "ask-mode") == set()
     assert checklist.covers("R6", "R6.2") and not checklist.covers("R6.1", "R6.2") and checklist.covers("R6.2", "R6.2")
     assert not checklist.covers("R6", "R60.1")
+
+
+def test_ids_belong_only_to_the_spec_named_before_them():
+    doc = "P1 ask-mode R3.1, R3.2 (not the trimmed search excerpt).\nP3 content-pipeline R6.1; evaluation report, see R9"
+    assert checklist.doc_refs(doc, "ask-mode") == {"R3.1", "R3.2"}
+    assert checklist.doc_refs(doc, "content-pipeline") == {"R6.1"}
+    assert checklist.doc_refs(doc, "search") == set()
+    assert checklist.doc_refs(doc, "evaluation") == set()
+
+
+def test_id_lists_expand_ranges_and_wrap_over_comment_lines():
+    assert checklist.doc_refs("spec: content-pipeline R6, R9 to R11", "content-pipeline") == {"R6", "R9", "R10", "R11"}
+    assert checklist.doc_refs("ask-mode R3.1\u2013R3.3", "ask-mode") == {"R3.1", "R3.2", "R3.3"}
+    wrapped = "// tests (spec: evaluation R2.9, R3.3,\n// R4.1; plan 4.2)\n"
+    assert checklist.doc_refs(wrapped, "evaluation") == {"R2.9", "R3.3", "R4.1"}
+
+
+def test_design_model_tests_are_not_counted():
+    doc = "Title.\n\nDesign-model tests: logic is defined here.\n\nP5 map-and-timeline R4\n"
+    assert checklist.doc_refs(doc, "map-and-timeline") == set()
+
+
+def test_real_design_model_files_are_marked():
+    docs = dict(checklist.collect_tests())
+    for name in ("test_citation", "test_quiz", "test_map"):
+        assert checklist.DESIGN_MODEL_MARK in docs[f"tests/properties/{name}.py"].lower()
+    assert checklist.DESIGN_MODEL_MARK not in docs["tests/properties/test_license.py"].lower()
 
 
 def test_checklist_marks_covered_criteria(tmp_path):

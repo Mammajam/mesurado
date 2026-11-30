@@ -1,5 +1,8 @@
 """Property-based tests for quiz session correctness.
 
+Design-model tests: the logic under test is defined in this file. Quiz screens were cut from the MVP on 2026-11-27, so
+there is no app code to test and these are not counted as coverage of the app.
+
 Spec traces
 -----------
 P4  quiz-session-no-repeats  quizzes R1.3

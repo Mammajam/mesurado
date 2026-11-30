@@ -1,5 +1,8 @@
 """Property-based tests for citation resolution and refusal.
 
+Design-model tests: the logic under test is defined in this file, not imported from the app. They are not counted as
+coverage of the app. The shipped Ask code is tested by app/test/properties.test.mjs and app/test/ask.test.mjs.
+
 Spec traces
 -----------
 P1  citation-resolution  ask-mode R3.1, R3.2, R3.3

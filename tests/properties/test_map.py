@@ -1,5 +1,8 @@
 """Property-based tests for map clustering and the link bus.
 
+Design-model tests: the logic under test is defined in this file. Map and timeline screens were cut from the MVP, so
+there is no app code to test and these are not counted as coverage of the app.
+
 Spec traces
 -----------
 P5  link-bus-unknown-ids  map-and-timeline R4
