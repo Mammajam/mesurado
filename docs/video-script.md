@@ -57,9 +57,10 @@ about 2:42.
 
 ## Sensitive-topic note
 
-The note "This touches money, health or law" used to appear for questions such as `Who was William Tubman?`,
-`What is Cape Mesurado?` and `What was the Berlin Conference?`. Fixed in the code on 2026-11-30; the public address
-keeps the old behaviour until the app is deployed again.
+The note "This touches money, health or law" used to appear for `Who was William Tubman?`, `What is Cape Mesurado?` and
+`What was the Berlin Conference?`. Fixed and deployed on 2026-11-30; checked on the public address in a desktop browser.
+A device that saved the app earlier gets the fix only after it has loaded the page online, **all Mesurado tabs and the
+installed app are then closed**, and it is opened again. Do this before turning on airplane mode.
 
 ## Claims to leave out
 
