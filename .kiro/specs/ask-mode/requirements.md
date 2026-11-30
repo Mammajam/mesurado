@@ -43,7 +43,7 @@ Glossary
 
 ### R4. Sensitive topics
 1. WHEN the question or the retrieved passages concern money, health or legal matters, THE answer card SHALL show a fixed note to consult a qualified professional, in addition to the extracts.
-2. THE sensitive-topic detection SHALL match whole words or listed phrases from a reviewed list, SHALL require the match to agree with the article's subject tag or a second listed term in the same passage, and the list SHALL live in a versioned file in the repo so that ordinary uses (for example the bank of a river) do not trigger the note.
+2. THE sensitive-topic detection SHALL match whole words or listed phrases from a reviewed list, SHALL require the match to agree with the article's subject tag or a second listed term in the same text (the question, a shown extract, or a quoted passage), SHALL count a match found only in a quoted passage outside its shown extracts WHEN the question also names a term of that topic, and the list SHALL live in a versioned file in the repo so that ordinary uses (for example the bank of a river) do not trigger the note.
 3. THE app SHALL NOT give dosage, diagnosis, legal advice or financial advice of its own; it shows passage text only.
 
 ### R5. Threshold and reproducibility

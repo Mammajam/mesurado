@@ -103,20 +103,35 @@ export function resolveExtracts(drafts, getPassage, articles) {
 
 // Money, health and legal topics (R4): two listed words in one text, or one word in an article of a matching subject.
 // A word also matches with a plural ending, and its singular and plural count as one listed word.
+// How many of a topic's listed words appear in a text.
+function termCount(text, terms) {
+  const line = ` ${wordsOf(text).join(" ")} `;
+  return terms.filter((t) => {
+    const term = wordsOf(t).join(" ");
+    return ["", "s", "es"].some((end) => line.includes(` ${term}${end} `));
+  }).length;
+}
+
 export function sensitiveTopics(texts, lists) {
   const found = [];
   for (const [topic, { terms, subjects = [] }] of Object.entries(lists.topics)) {
     const matched = texts.some(({ text, subject }) => {
-      const line = ` ${wordsOf(text).join(" ")} `;
-      const count = terms.filter((t) => {
-        const term = wordsOf(t).join(" ");
-        return ["", "s", "es"].some((end) => line.includes(` ${term}${end} `));
-      }).length;
+      const count = termCount(text, terms);
       return count >= 2 || (count === 1 && subjects.includes(subject));
     });
     if (matched) found.push(topic);
   }
   return found;
+}
+
+// Whether the answer card carries the note (R4.2). The question or a shown quote counts on its own. A passage behind
+// a quote counts only if the question also names the topic: a long passage of history often mentions a law or a court.
+export function answerTopics({ question, extracts, passages }, lists) {
+  const shown = sensitiveTopics([{ text: question }, ...extracts], lists);
+  const behind = sensitiveTopics(passages, lists);
+  return Object.entries(lists.topics)
+    .filter(([topic, { terms }]) => shown.includes(topic) || (behind.includes(topic) && termCount(question, terms) > 0))
+    .map(([topic]) => topic);
 }
 
 function refusal(question, hits, reason, config) {
@@ -135,10 +150,12 @@ export function decide({ question, hits, passages, terms, articles, config, sens
   const extracts = resolveExtracts(drafts, (id) => passages.get(id) ?? null, articles).slice(0, config.maxExtracts);
   if (!extracts.length) return refusal(question, hits, drafts.length ? "unresolved" : "below-threshold", config);
   const used = [...new Set(extracts.map((e) => e.passageId))];
-  const topics = sensitiveTopics(
-    [{ text: question }, ...used.map((id) => ({ text: passages.get(id).text, subject: articles.get(passages.get(id).articleId).subject }))],
-    sensitive,
-  );
+  const subjectOf = (id) => articles.get(passages.get(id).articleId).subject;
+  const topics = answerTopics({
+    question,
+    extracts: extracts.map((x) => ({ text: x.text, subject: subjectOf(x.passageId) })),
+    passages: used.map((id) => ({ text: passages.get(id).text, subject: subjectOf(id) })),
+  }, sensitive);
   return {
     kind: "answer", question, extracts, passagesUsed: used.length, mode: config.mode,
     passages: Object.fromEntries(used.map((id) => [id, passages.get(id).text])),

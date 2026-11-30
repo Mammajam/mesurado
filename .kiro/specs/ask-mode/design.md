@@ -26,7 +26,7 @@ Every step is plain code. There is no model in the loop, so there is no way to p
 - **citation resolver (the gate):** for each extract, check that `passageId` exists in the pack and that
   `getPassage(passageId).text.includes(extract.text)` (exact match including whitespace). Drop failures. If zero remain, return the Refusal. This function is pure,
   has no dependency on search quality, and is the one place the cite-or-refuse rule is enforced.
-- **sensitive-topic note:** match whole words and listed phrases, also with a plural ending, from `app/config/sensitive.json` (money, health, legal) in the question and passages. A match counts only when the article's subject tag agrees or a second listed term appears in the same passage, which avoids false triggers such as "river bank". If matched, attach the fixed professional-advice note.
+- **sensitive-topic note:** match whole words and listed phrases, also with a plural ending, from `app/config/sensitive.json` (money, health, legal) in the question, shown extracts and quoted passages. A match counts only when the article's subject tag agrees or a second listed term appears in the same text, which avoids false triggers such as "river bank". A match in a quoted passage but not in its shown extracts counts only if the question also names a term of that topic, so a biography that mentions law studies does not raise the note. If matched, attach the fixed professional-advice note.
 - **Answerer interface:** `answer(question, hits, config) -> AnswerCard | Refusal`. `ExtractiveAnswerer` is the only
   implementation. A future `GenerativeAnswerer` would return the same type and be run through the same resolver.
 

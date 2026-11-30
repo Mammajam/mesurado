@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import fc from "fast-check";
-import { ask, checkQuestion, decide, extractiveAnswerer, resolveExtracts, searchQuery, sensitiveTopics } from "../src/ask.js";
+import { answerTopics, ask, checkQuestion, decide, extractiveAnswerer, resolveExtracts, searchQuery, sensitiveTopics } from "../src/ask.js";
 import { openPack } from "../src/pack.js";
 import { createSearch } from "../src/search.js";
 import { sentences } from "../src/sentences.js";
@@ -130,6 +130,21 @@ test("the professional note needs two listed words, so a river bank does not tri
   // One word in two forms is still one word.
   assert.deepEqual(topics("A loan, then more loans."), []);
   assert.deepEqual(topics("The court sat beside other courts."), []);
+});
+
+test("a word elsewhere in the passage raises the note only if the question names the topic", () => {
+  const topics = (question, quote, passage) =>
+    answerTopics({ question, extracts: [{ text: quote }], passages: [{ text: passage }] }, sensitive);
+  const schooling = "He was born in Harper. He later studied law and worked as a lawyer.";
+  assert.deepEqual(topics("Who was William Tubman?", "He was born in Harper.", schooling), []);
+  assert.deepEqual(topics("What law did he study?", "He was born in Harper.", schooling), ["legal"]);
+  assert.deepEqual(topics("What did he do?", "He later studied law and worked as a lawyer.", schooling), ["legal"]);
+  const outbreak = "Malaria is a disease. Mosquitoes carry it.";
+  assert.deepEqual(topics("Which insect passes malaria to people?", "Mosquitoes carry it.", outbreak), ["health"]);
+  assert.deepEqual(topics("What do mosquitoes carry?", "Mosquitoes carry it.", outbreak), []);
+  // The question alone is enough, and one topic does not unlock another.
+  assert.deepEqual(topics("Can a court make me repay a loan to the bank?", "He was born in Harper.", "He was born in Harper."), ["money"]);
+  assert.deepEqual(topics("Is malaria common?", "He was born in Harper.", schooling), []);
 });
 
 test("a passage that does not mention a year in the question is not quoted", () => {
