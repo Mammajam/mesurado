@@ -1,6 +1,7 @@
 # Devpost draft (Kiroween 2026)
 
-Draft text for the Devpost form, written 2026-11-28 from the repository. Saved on Devpost on 2026-11-28: the project
+Draft text for the Devpost form, written 2026-11-28 from the repository; Kiro section updated 2026-11-30 (this file
+only, not the saved form). Saved on Devpost on 2026-11-28: the project
 overview step (name and elevator pitch), and on the project details step the story, tags and two links. The details
 step stays unticked until a demo video link is added. The additional info step is saved except the Kiro answer, which
 is empty, so that step is unticked too. The draft is not submitted.
@@ -55,7 +56,7 @@ Not claimed, because it is not built or not shown: map, timeline and quiz screen
 on-device model, speed or offline results on a phone. The questions were drafted by Claude and are not expert reviewed.
 
 **Built with:** javascript, python, progressive-web-app, service-workers, web-workers, node.js, wikipedia, pytest,
-hypothesis, fast-check, mcp, uv. Add `kiro` once the Kiro section below is true.
+hypothesis, fast-check, mcp, uv, kiro (add `kiro` to the saved form).
 
 **"Try it out" links:** https://mesurado-beta.vercel.app/ and https://github.com/Mammajam/mesurado (saved on Devpost)
 
@@ -77,15 +78,23 @@ hypothesis, fast-check, mcp, uv. Add `kiro` once the Kiro section below is true.
 
 > No pre-existing project code: the repository was started on November 16, 2026. Content comes from Wikipedia
 > (CC BY-SA 4.0) and Natural Earth (public domain); the pipeline uses open-source Python packages and the
-> all-MiniLM-L6-v2 embedding model (Apache-2.0). Code was written with AI assistance from Claude Code, recorded in the
-> commit history.
+> all-MiniLM-L6-v2 embedding model (Apache-2.0). Code was written with AI assistance, mainly Claude Code (recorded in
+> the commit history), and one task with Kiro (commit 661103b).
 
-**How the project meets the technology requirement** **[YOU, then rewrite]**
+**How the project meets the technology requirement** **[YOU: check and put in your own words]**
 
-What the repository holds: six specs with requirements, design and tasks; five steering files; two hook files; an MCP
-configuration for a custom `pack-validator` server; one custom agent (`pack-auditor`, added with Claude Code);
-property-based tests. There is no Kiro power. The steps for running these in Kiro are in `docs/kiro-run.md`.
+Draft from what was observed on 2026-11-30 (details in `docs/kiro-run.md`):
 
-What the repository does not show: that any of this was used **in Kiro**. The commits record Claude Code, and the
-hooks have not been observed firing in Kiro. Write this answer only from what you actually do in Kiro: which Kiro app,
-which specs or tasks it ran, which hooks fired, what the validator server did there.
+> I used the Kiro IDE (1.5.49). The repository holds six specs, five steering files, two hook files defining three
+> hooks, an MCP configuration for a custom pack-validator server, and a custom pack-auditor agent. In Kiro, the
+> validator server connected and its validate_pack tool checked the content pack: 87 articles, 2,826 passages, no
+> errors, one warning. From a chat request, Kiro implemented the property-based testing task of the evaluation spec and
+> committed it (661103b). Its edit to the spec's task list triggered the hook that rebuilds the test checklist, and the
+> end-of-turn hook ran. Review showed that several of the new tests checked logic inside the test files, not the app,
+> and inflated the checklist; I corrected that with Claude Code (5029915). The project was otherwise built mainly with
+> Claude Code, including the specs, steering files, hooks, validator and agent.
+
+Check before sending: "built mainly with Claude Code" and who wrote each file against your own knowledge. The form also
+asks about differences between Kiro's apps, specs versus vibe coding, and Kiro powers. Only the IDE was used, the one
+recorded session was in vibe mode, and there is no Kiro power. Do not claim the pack-auditor agent, the pack-change
+file hook, the Correctness feature or steering behaviour unless you observe them.
